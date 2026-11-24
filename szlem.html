@@ -25,7 +25,9 @@
   .eyebrow { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
   h1 { margin: 6px 0 4px; font-size: clamp(28px, 6vw, 44px); font-weight: 800; letter-spacing: -0.01em; }
   .sub { margin: 0 0 18px; color: var(--muted); font-size: 15px; }
-  .rules { margin: 0 0 22px; color: var(--muted); font-size: 14px; line-height: 1.55; max-width: 760px; }
+  .rules { margin: 0 0 22px; color: var(--muted); font-size: 14px; line-height: 1.55; max-width: 760px; display: flex; flex-direction: column; gap: 6px; }
+  .rules p { margin: 0; }
+  .rules p:first-child { color: var(--text); font-size: 15px; }
   .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 22px; backdrop-filter: blur(6px); }
   .panel-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
   h2 { margin: 0; font-size: 22px; font-weight: 700; }
@@ -74,7 +76,7 @@
   <div class="eyebrow">parkrun Wzniesienie Osowy</div>
   <h1 id="title">Leśny Szlem Parkrunnera</h1>
   <p class="sub" id="subtitle"></p>
-  <p class="rules">Liczy się <b>współczynnik wieku</b> (%) z każdej edycji. Klasyfikacja to suma z wszystkich edycji Szlema — kto opuści edycję, dostaje za nią 0. Mężczyźni i kobiety mają osobne klasyfikacje open; kategoria wiekowa jest podana informacyjnie. Tabela aktualizuje się po każdej edycji.</p>
+  <div class="rules" id="rules"><p>Liczy się <b>współczynnik wieku</b> (%) z każdej edycji. Klasyfikacja to suma z wszystkich edycji Szlema — kto opuści edycję, dostaje za nią 0. Mężczyźni i kobiety mają osobne klasyfikacje open; kategoria wiekowa jest podana informacyjnie. Tabela aktualizuje się po każdej edycji.</p></div>
 
   <div class="panel">
     <div class="panel-head">
@@ -143,6 +145,11 @@
       data = d;
       document.getElementById('title').textContent = d.title;
       document.getElementById('subtitle').textContent = d.subtitle;
+      // The organiser's own description, when the competition has one, replaces the
+      // generic rules text.
+      if (d.description && d.description.length) {
+        document.getElementById('rules').innerHTML = d.description.map(p => `<p>${esc(p)}</p>`).join('');
+      }
       const held = d.events.filter(e => e.held).length;
       const when = new Date(d.generatedAt);
       const pad = n => String(n).padStart(2, '0');
