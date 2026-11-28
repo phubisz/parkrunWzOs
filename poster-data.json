@@ -3,12 +3,12 @@
   "edition": 242,
   "date": "2026-11-21",
   "distanceKm": 5,
-  "generatedAt": "2026-11-21T09:52:08.293Z",
+  "generatedAt": "2026-11-28T09:40:07.335Z",
   "finishers": 115,
   "men": 67,
   "women": 43,
   "unknown": 5,
-  "volunteers": 20,
+  "volunteers": 22,
   "personalBests": 3,
   "firstTimers": 9,
   "caption": "",
@@ -16,6 +16,21 @@
     {
       "count": 25,
       "name": "Paweł KOŁC",
+      "kind": "parkrun"
+    },
+    {
+      "count": 50,
+      "name": "Robert NAPIÓRKOWSKI",
+      "kind": "parkrun"
+    },
+    {
+      "count": 100,
+      "name": "Izabela HENDRICH",
+      "kind": "parkrun"
+    },
+    {
+      "count": 100,
+      "name": "Tomasz HENDRICH",
       "kind": "parkrun"
     }
   ],
@@ -60,7 +75,7 @@
     {
       "name": "Mariusz PEPLIŃSKI",
       "sex": "M",
-      "runs": 470
+      "runs": 471
     }
   ],
   "mostVolunteerCredits": [
@@ -70,7 +85,7 @@
     },
     {
       "name": "Małgorzata MACIERZANKA",
-      "credits": 232
+      "credits": 233
     },
     {
       "name": "Łukasz GOŁASZEWSKI",
@@ -101,7 +116,9 @@
     "Przemysław HUBISZ",
     "Małgorzata MACIERZANKA",
     "Antonina MAKOWSKA",
+    "Zofia NAPIÓRKOWSKA",
     "Sławomir PIETKUN",
+    "Marcin SKŁODOWSKI",
     "Karolina WOJCIECHOWSKA"
   ]
 }
