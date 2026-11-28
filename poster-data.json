@@ -1,23 +1,18 @@
 {
   "event": "parkrun Wzniesienie Osowy",
-  "edition": 242,
-  "date": "2026-11-21",
+  "edition": 243,
+  "date": "2026-11-28",
   "distanceKm": 5,
-  "generatedAt": "2026-11-28T09:40:07.335Z",
-  "finishers": 115,
-  "men": 67,
-  "women": 43,
-  "unknown": 5,
-  "volunteers": 22,
-  "personalBests": 3,
-  "firstTimers": 9,
+  "generatedAt": "2026-11-28T09:52:11.950Z",
+  "finishers": 88,
+  "men": 59,
+  "women": 28,
+  "unknown": 1,
+  "volunteers": 18,
+  "personalBests": 7,
+  "firstTimers": 5,
   "caption": "",
   "milestones": [
-    {
-      "count": 25,
-      "name": "Paweł KOŁC",
-      "kind": "parkrun"
-    },
     {
       "count": 50,
       "name": "Robert NAPIÓRKOWSKI",
@@ -36,89 +31,89 @@
   ],
   "fastest": [
     {
-      "name": "Piotr KAPISZKA",
+      "name": "Jakub KISIELIŃSKI",
       "sex": "M",
-      "time": "20:08",
+      "time": "18:57",
       "ageGroup": "SM25-29",
-      "ageGrade": 64.07
+      "ageGrade": 68.07
     },
     {
-      "name": "Weronika WOJNAROWSKA",
+      "name": "Joanna KUJAWSKA-FREJLICH",
       "sex": "F",
-      "time": "23:45",
+      "time": "22:09",
       "ageGroup": "VW40-44",
-      "ageGrade": 64.77
+      "ageGrade": 69.45
     }
   ],
   "bestAgeGrade": [
     {
-      "name": "Zbigniew LULIS",
+      "name": "Daniel SKRZYPKOWSKI",
       "sex": "M",
-      "time": "25:39",
-      "ageGroup": "VM65-69",
-      "ageGrade": 66.02
+      "time": "19:38",
+      "ageGroup": "VM50-54",
+      "ageGrade": 77.59
     },
     {
-      "name": "Joanna DZIEWIATOWSKA",
+      "name": "Joanna KUJAWSKA-FREJLICH",
       "sex": "F",
-      "time": "26:10",
-      "ageGroup": "VW50-54",
-      "ageGrade": 65.67
+      "time": "22:09",
+      "ageGroup": "VW40-44",
+      "ageGrade": 69.45
     }
   ],
   "mostParkruns": [
     {
-      "name": "Tomasz Henryk BAGROWSKI",
+      "name": "Jakub KISIELIŃSKI",
       "sex": "M",
-      "runs": 507
+      "runs": 579
     },
     {
-      "name": "Mariusz PEPLIŃSKI",
+      "name": "Leszek NASTROŻNY",
       "sex": "M",
-      "runs": 471
+      "runs": 432
     }
   ],
   "mostVolunteerCredits": [
-    {
-      "name": "Adam JODKO-NARKIEWICZ",
-      "credits": 236
-    },
     {
       "name": "Małgorzata MACIERZANKA",
       "credits": 233
     },
     {
-      "name": "Łukasz GOŁASZEWSKI",
-      "credits": 213
+      "name": "Andrzej MIARCZYŃSKI",
+      "credits": 194
+    },
+    {
+      "name": "Michał ABRAMOWICZ",
+      "credits": 157
     }
   ],
   "newPBs": [
-    "Krzysztof RYCHTER",
-    "Nikodem TABACZYŃSKI",
-    "Joanna ROLBIECKA"
+    "Kamil TROKA",
+    "Tomasz RÓŻAŃSKI",
+    "Adam NABOŻNY",
+    "Marcin DANIELEWICZ",
+    "Sebastian ROSA",
+    "Magdalena ROSA",
+    "Honorata ADASZEWSKA"
   ],
   "volunteerList": [
-    "Adam JODKO-NARKIEWICZ",
-    "Łukasz GOŁASZEWSKI",
+    "Marcin SKŁODOWSKI",
     "Bartosz WOJCIECHOWSKI",
-    "Marcin CHOJNOWSKI",
-    "Antonina NAPIÓRKOWSKA",
-    "Jakub REGLIŃSKI",
-    "Stanisław ŚWIGOST",
+    "Piotr LISIECKI",
+    "Maja SKRZYPKOWSKA",
+    "Mikołaj WÓJCIK",
     "Marian KOSZAŁKA",
     "Michał ABRAMOWICZ",
-    "Andrzej MIARCZYŃSKI",
-    "Weronika WOJNAROWSKA",
+    "Magdalena ROSA",
+    "Sebastian ROSA",
     "Magda IWANOWICZ",
-    "Arek-Osa OSSOWSKI",
     "Jarosław PIWOWARSKI",
+    "Rafał ELŻANOWSKI",
     "Tadeusz FIC",
-    "Przemysław HUBISZ",
+    "Ewa KREFT",
     "Małgorzata MACIERZANKA",
-    "Antonina MAKOWSKA",
-    "Zofia NAPIÓRKOWSKA",
-    "Sławomir PIETKUN",
-    "Marcin SKŁODOWSKI",
-    "Karolina WOJCIECHOWSKA"
+    "Andrzej MIARCZYŃSKI",
+    "Arek-Osa OSSOWSKI",
+    "Sławomir PIETKUN"
   ]
 }
