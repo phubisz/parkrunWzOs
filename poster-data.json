@@ -1,123 +1,103 @@
 {
   "event": "parkrun Wzniesienie Osowy",
-  "edition": 243,
-  "date": "2026-11-28",
+  "edition": 244,
+  "date": "2026-12-05",
   "distanceKm": 5,
-  "generatedAt": "2026-11-30T14:18:07.922Z",
-  "finishers": 87,
-  "men": 59,
-  "women": 28,
-  "unknown": 0,
-  "volunteers": 21,
-  "personalBests": 8,
-  "firstTimers": 5,
+  "generatedAt": "2026-12-05T09:52:08.699Z",
+  "finishers": 66,
+  "men": 43,
+  "women": 21,
+  "unknown": 2,
+  "volunteers": 15,
+  "personalBests": 0,
+  "firstTimers": 4,
   "caption": "",
   "milestones": [
     {
-      "count": 50,
-      "name": "Robert NAPIÓRKOWSKI",
+      "count": 25,
+      "name": "Aleksandra GAŃCZA",
       "kind": "parkrun"
     },
     {
       "count": 100,
-      "name": "Izabela HENDRICH",
-      "kind": "parkrun"
-    },
-    {
-      "count": 100,
-      "name": "Tomasz HENDRICH",
+      "name": "Przemysław HUBISZ",
       "kind": "parkrun"
     }
   ],
   "fastest": [
     {
-      "name": "Jakub KISIELIŃSKI",
+      "name": "Tomasz Henryk BAGROWSKI",
       "sex": "M",
-      "time": "18:57",
-      "ageGroup": "SM25-29",
-      "ageGrade": 68.07
+      "time": "21:11",
+      "ageGroup": "VM45-49",
+      "ageGrade": 66.96
     },
     {
-      "name": "Joanna KUJAWSKA-FREJLICH",
+      "name": "Vitaliya KUKOBNIKAVA",
       "sex": "F",
-      "time": "22:09",
-      "ageGroup": "VW40-44",
-      "ageGrade": 69.45
+      "time": "25:24",
+      "ageGroup": "SW30-34",
+      "ageGrade": 58.53
     }
   ],
   "bestAgeGrade": [
     {
-      "name": "Daniel SKRZYPKOWSKI",
+      "name": "Tomasz Henryk BAGROWSKI",
       "sex": "M",
-      "time": "19:38",
-      "ageGroup": "VM50-54",
-      "ageGrade": 77.59
+      "time": "21:11",
+      "ageGroup": "VM45-49",
+      "ageGrade": 66.96
     },
     {
-      "name": "Joanna KUJAWSKA-FREJLICH",
+      "name": "Danuta RICHERT",
       "sex": "F",
-      "time": "22:09",
-      "ageGroup": "VW40-44",
-      "ageGrade": 69.45
+      "time": "26:25",
+      "ageGroup": "VW45-49",
+      "ageGrade": 62.71
     }
   ],
   "mostParkruns": [
     {
-      "name": "Jakub KISIELIŃSKI",
+      "name": "Tomasz Henryk BAGROWSKI",
       "sex": "M",
-      "runs": 579
+      "runs": 509
     },
     {
       "name": "Leszek NASTROŻNY",
       "sex": "M",
-      "runs": 432
+      "runs": 433
     }
   ],
   "mostVolunteerCredits": [
     {
       "name": "Małgorzata MACIERZANKA",
-      "credits": 233
+      "credits": 234
     },
     {
       "name": "Andrzej MIARCZYŃSKI",
-      "credits": 194
+      "credits": 195
     },
     {
-      "name": "Michał ABRAMOWICZ",
-      "credits": 157
+      "name": "Magda IWANOWICZ",
+      "credits": 158
     }
   ],
-  "newPBs": [
-    "Kamil TROKA",
-    "Tomasz RÓŻAŃSKI",
-    "Adam NABOŻNY",
-    "Marcin DANIELEWICZ",
-    "Sebastian ROSA",
-    "Magdalena ROSA",
-    "Bogumiła TROJANOWSKA",
-    "Honorata ADASZEWSKA"
-  ],
+  "newPBs": [],
   "volunteerList": [
     "Marcin SKŁODOWSKI",
-    "Bartosz WOJCIECHOWSKI",
-    "Karolina WOJCIECHOWSKA",
-    "Piotr LISIECKI",
-    "Maja SKRZYPKOWSKA",
     "Mikołaj WÓJCIK",
+    "Jacek BOBKIEWICZ",
+    "Piotr LISIECKI",
+    "Bartosz WOJCIECHOWSKI",
     "Marian KOSZAŁKA",
-    "Michał ABRAMOWICZ",
-    "Agata ORŁOWSKA",
+    "Przemysław HUBISZ",
+    "Andrzej MIARCZYŃSKI",
     "Magdalena ROSA",
-    "Sebastian ROSA",
     "Magda IWANOWICZ",
     "Jarosław PIWOWARSKI",
-    "Rafał ELŻANOWSKI",
-    "Tadeusz FIC",
-    "Ewa KREFT",
+    "Adam MACIERZANKA",
     "Małgorzata MACIERZANKA",
-    "Andrzej MIARCZYŃSKI",
-    "Monika OSSOWSKA",
-    "Arek-Osa OSSOWSKI",
-    "Sławomir PIETKUN"
+    "Sławomir PIETKUN",
+    "Ignacy ROLBIECKI"
   ]
 }
