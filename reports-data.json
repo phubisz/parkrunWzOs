@@ -1,19 +1,20 @@
 [
     {
-        "Name": "Artur SZULC",
-        "RunnerID": "7497541",
-        "Report_Title": "100 Runs",
-        "num_of_visits": 8,
-        "Report_Template": "DYPLOMB100.png",
-        "CelebDate": "12.12.2026"
-    },
-    {
         "Name": "Andrzej MIARCZYŃSKI",
         "RunnerID": "7524336",
         "Report_Title": "200 Runs",
-        "num_of_visits": 8,
+        "num_of_visits": 7,
         "Report_Template": "DYPLOMB200.png",
-        "CelebDate": "12.12.2026"
+        "CelebDate": "19.12.2026",
+        "FirstOpportunity": "12.12.2026"
+    },
+    {
+        "Name": "Agnieszka ZAKRZEWSKA",
+        "RunnerID": "11730763",
+        "Report_Title": "25 Runs",
+        "num_of_visits": 6,
+        "Report_Template": "DYPLOMB25.png",
+        "CelebDate": "19.12.2026"
     },
     {
         "Name": "Malgorzata PRUŚ",
@@ -21,7 +22,8 @@
         "Report_Title": "25 Runs",
         "num_of_visits": 3,
         "Report_Template": "DYPLOMB25.png",
-        "CelebDate": "12.12.2026"
+        "CelebDate": "19.12.2026",
+        "FirstOpportunity": "12.12.2026"
     },
     {
         "Name": "Aleksandra KOWALSKA",
@@ -29,8 +31,16 @@
         "Report_Title": "100 Runs",
         "num_of_visits": 3,
         "Report_Template": "DYPLOMB100.png",
-        "CelebDate": "12.12.2026",
+        "CelebDate": "19.12.2026",
         "FirstOpportunity": "21.11.2026"
+    },
+    {
+        "Name": "Gregory LEIGHTON",
+        "RunnerID": "7739680",
+        "Report_Title": "100 Runs",
+        "num_of_visits": 3,
+        "Report_Template": "DYPLOMB100.png",
+        "CelebDate": "19.12.2026"
     },
     {
         "Name": "Franciszek KOWALSKI",
@@ -38,24 +48,8 @@
         "Report_Title": "10 Runs",
         "num_of_visits": 1,
         "Report_Template": "DYPLOMB10.png",
-        "CelebDate": "12.12.2026",
+        "CelebDate": "19.12.2026",
         "FirstOpportunity": "31.10.2026"
-    },
-    {
-        "Name": "Dariusz SUSKI",
-        "RunnerID": "1197763",
-        "Report_Title": "100 Runs",
-        "num_of_visits": 1,
-        "Report_Template": "DYPLOMB100.png",
-        "CelebDate": "12.12.2026"
-    },
-    {
-        "Name": "Krzysztof STAEVEN",
-        "RunnerID": "8187591",
-        "Report_Title": "50 Runs",
-        "num_of_visits": 1,
-        "Report_Template": "DYPLOMB50.png",
-        "CelebDate": "12.12.2026"
     },
     {
         "Name": "Marta PRUSAK",
@@ -63,7 +57,7 @@
         "Report_Title": "50 Wolo",
         "num_of_visits": 1,
         "Report_Template": "DYPLOMW50.png",
-        "CelebDate": "12.12.2026",
+        "CelebDate": "19.12.2026",
         "FirstOpportunity": "05.12.2026"
     }
 ]
