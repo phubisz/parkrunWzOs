@@ -1,103 +1,102 @@
 {
   "event": "parkrun Wzniesienie Osowy",
-  "edition": 244,
-  "date": "2026-12-05",
+  "edition": 245,
+  "date": "2026-12-12",
   "distanceKm": 5,
-  "generatedAt": "2026-12-05T09:52:08.699Z",
-  "finishers": 66,
-  "men": 43,
-  "women": 21,
-  "unknown": 2,
-  "volunteers": 15,
+  "generatedAt": "2026-12-12T09:52:09.772Z",
+  "finishers": 74,
+  "men": 44,
+  "women": 25,
+  "unknown": 5,
+  "volunteers": 19,
   "personalBests": 0,
-  "firstTimers": 4,
+  "firstTimers": 3,
   "caption": "",
   "milestones": [
     {
-      "count": 25,
-      "name": "Aleksandra GAŃCZA",
-      "kind": "parkrun"
-    },
-    {
       "count": 100,
-      "name": "Przemysław HUBISZ",
+      "name": "Artur SZULC",
       "kind": "parkrun"
     }
   ],
   "fastest": [
     {
-      "name": "Tomasz Henryk BAGROWSKI",
+      "name": "Michał BARTKOWIAK",
       "sex": "M",
-      "time": "21:11",
-      "ageGroup": "VM45-49",
-      "ageGrade": 66.96
+      "time": "21:28",
+      "ageGroup": "VM35-39",
+      "ageGrade": 63.12
     },
     {
-      "name": "Vitaliya KUKOBNIKAVA",
+      "name": "Joanna DZIEWIATOWSKA",
       "sex": "F",
-      "time": "25:24",
-      "ageGroup": "SW30-34",
-      "ageGrade": 58.53
+      "time": "28:14",
+      "ageGroup": "VW50-54",
+      "ageGrade": 60.86
     }
   ],
   "bestAgeGrade": [
     {
-      "name": "Tomasz Henryk BAGROWSKI",
+      "name": "Tomasz HENDRICH",
       "sex": "M",
-      "time": "21:11",
-      "ageGroup": "VM45-49",
-      "ageGrade": 66.96
+      "time": "22:47",
+      "ageGroup": "VM50-54",
+      "ageGrade": 64.74
     },
     {
-      "name": "Danuta RICHERT",
+      "name": "Joanna DZIEWIATOWSKA",
       "sex": "F",
-      "time": "26:25",
-      "ageGroup": "VW45-49",
-      "ageGrade": 62.71
+      "time": "28:14",
+      "ageGroup": "VW50-54",
+      "ageGrade": 60.86
     }
   ],
   "mostParkruns": [
     {
       "name": "Tomasz Henryk BAGROWSKI",
       "sex": "M",
-      "runs": 509
+      "runs": 510
     },
     {
-      "name": "Leszek NASTROŻNY",
+      "name": "Mariusz PEPLIŃSKI",
       "sex": "M",
-      "runs": 433
+      "runs": 472
     }
   ],
   "mostVolunteerCredits": [
     {
-      "name": "Małgorzata MACIERZANKA",
-      "credits": 234
+      "name": "Kornelia Anna FRANKIEWICZ",
+      "credits": 285
     },
     {
-      "name": "Andrzej MIARCZYŃSKI",
-      "credits": 195
+      "name": "Andrzej Tomasz FRANKIEWICZ",
+      "credits": 282
     },
     {
-      "name": "Magda IWANOWICZ",
-      "credits": 158
+      "name": "Żaneta Anna FRANKIEWICZ",
+      "credits": 262
     }
   ],
   "newPBs": [],
   "volunteerList": [
-    "Marcin SKŁODOWSKI",
-    "Mikołaj WÓJCIK",
-    "Jacek BOBKIEWICZ",
-    "Piotr LISIECKI",
-    "Bartosz WOJCIECHOWSKI",
+    "Sławomir PIETKUN",
+    "Adam JODKO-NARKIEWICZ",
+    "Zofia NAPIÓRKOWSKA",
+    "Andrzej Tomasz FRANKIEWICZ",
+    "Antonina NAPIÓRKOWSKA",
+    "Ewa KREFT",
     "Marian KOSZAŁKA",
-    "Przemysław HUBISZ",
-    "Andrzej MIARCZYŃSKI",
-    "Magdalena ROSA",
+    "Michał ABRAMOWICZ",
+    "Robert NAPIÓRKOWSKI",
+    "Weronika WOJNAROWSKA",
     "Magda IWANOWICZ",
     "Jarosław PIWOWARSKI",
-    "Adam MACIERZANKA",
+    "Jerzy DANIELEWICZ",
+    "Małgorzata DANIELEWICZ",
+    "Kornelia Anna FRANKIEWICZ",
+    "Żaneta Anna FRANKIEWICZ",
+    "Przemysław HUBISZ",
     "Małgorzata MACIERZANKA",
-    "Sławomir PIETKUN",
-    "Ignacy ROLBIECKI"
+    "Marcin SKŁODOWSKI"
   ]
 }
