@@ -1,105 +1,111 @@
 {
   "event": "parkrun Wzniesienie Osowy",
-  "edition": 245,
-  "date": "2026-12-12",
+  "edition": 246,
+  "date": "2026-12-19",
   "distanceKm": 5,
-  "generatedAt": "2026-12-12T17:54:19.438Z",
-  "finishers": 74,
-  "men": 44,
-  "women": 25,
-  "unknown": 5,
-  "volunteers": 22,
-  "personalBests": 0,
-  "firstTimers": 3,
+  "generatedAt": "2026-12-19T09:52:07.161Z",
+  "finishers": 86,
+  "men": 53,
+  "women": 33,
+  "unknown": 0,
+  "volunteers": 15,
+  "personalBests": 2,
+  "firstTimers": 5,
   "caption": "",
   "milestones": [
     {
+      "count": 10,
+      "name": "Antonina MAKOWSKA",
+      "kind": "inne"
+    },
+    {
+      "count": 25,
+      "name": "Agnieszka ZAKRZEWSKA",
+      "kind": "parkrun"
+    },
+    {
       "count": 100,
-      "name": "Artur SZULC",
+      "name": "Aleksandra KOWALSKA",
       "kind": "parkrun"
     }
   ],
   "fastest": [
     {
-      "name": "Michał BARTKOWIAK",
+      "name": "Franciszek BAGINSKI",
       "sex": "M",
-      "time": "21:28",
-      "ageGroup": "VM35-39",
-      "ageGrade": 63.12
+      "time": "19:13",
+      "ageGroup": "JM15-17",
+      "ageGrade": 72.42
     },
     {
       "name": "Joanna DZIEWIATOWSKA",
       "sex": "F",
-      "time": "28:14",
+      "time": "25:41",
       "ageGroup": "VW50-54",
-      "ageGrade": 60.86
+      "ageGrade": 66.9
     }
   ],
   "bestAgeGrade": [
     {
-      "name": "Tomasz HENDRICH",
+      "name": "Franciszek BAGINSKI",
       "sex": "M",
-      "time": "22:47",
-      "ageGroup": "VM50-54",
-      "ageGrade": 64.74
+      "time": "19:13",
+      "ageGroup": "JM15-17",
+      "ageGrade": 72.42
     },
     {
       "name": "Joanna DZIEWIATOWSKA",
       "sex": "F",
-      "time": "28:14",
+      "time": "25:41",
       "ageGroup": "VW50-54",
-      "ageGrade": 60.86
+      "ageGrade": 66.9
     }
   ],
   "mostParkruns": [
     {
-      "name": "Tomasz Henryk BAGROWSKI",
+      "name": "Jarek SKOPCZYŃSKI",
       "sex": "M",
-      "runs": 510
+      "runs": 392
     },
     {
-      "name": "Mariusz PEPLIŃSKI",
+      "name": "Janek SKOPCZYŃSKI",
       "sex": "M",
-      "runs": 472
+      "runs": 383
     }
   ],
   "mostVolunteerCredits": [
     {
-      "name": "Kornelia Anna FRANKIEWICZ",
-      "credits": 285
+      "name": "Adam JODKO-NARKIEWICZ",
+      "credits": 240
     },
     {
-      "name": "Andrzej Tomasz FRANKIEWICZ",
-      "credits": 282
+      "name": "Małgorzata MACIERZANKA",
+      "credits": 236
     },
     {
-      "name": "Żaneta Anna FRANKIEWICZ",
-      "credits": 262
+      "name": "Łukasz GOŁASZEWSKI",
+      "credits": 217
     }
   ],
-  "newPBs": [],
+  "newPBs": [
+    "Artur FELDZENSZTAJN",
+    "Michał NOWACZYK"
+  ],
   "volunteerList": [
     "Sławomir PIETKUN",
-    "Adam JODKO-NARKIEWICZ",
-    "Zofia NAPIÓRKOWSKA",
     "Justyna DANIELEWICZ",
-    "Antonina NAPIÓRKOWSKA",
-    "Ewa KREFT",
-    "Michał ABRAMOWICZ",
+    "Małgorzata DANIELEWICZ",
+    "Krzysztof ITRICH",
+    "Łukasz GOŁASZEWSKI",
     "Marian KOSZAŁKA",
-    "Bożena KUJAWSKA-KAPISZKA",
-    "Robert NAPIÓRKOWSKI",
-    "Weronika WOJNAROWSKA",
+    "Michał ABRAMOWICZ",
+    "Łukasz BANIAK",
+    "Przemysław HUBISZ",
     "Magda IWANOWICZ",
     "Jarosław PIWOWARSKI",
     "Jerzy DANIELEWICZ",
-    "Małgorzata DANIELEWICZ",
-    "Andrzej Tomasz FRANKIEWICZ",
-    "Kornelia Anna FRANKIEWICZ",
-    "Żaneta Anna FRANKIEWICZ",
-    "Przemysław HUBISZ",
+    "Adam JODKO-NARKIEWICZ",
     "Małgorzata MACIERZANKA",
-    "Antonina MAKOWSKA",
-    "Marcin SKŁODOWSKI"
+    "Antonina MAKOWSKA"
   ]
 }
