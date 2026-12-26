@@ -7,7 +7,7 @@
     "Trzy parkruny, jedna klasyfikacja Open liczona wg współczynnika wieku oddzielnie dla K i M.",
     "Terminy spotkań: 26.12.2026, 01.01.2027, 02.01.2027"
   ],
-  "generatedAt": "2026-12-26T11:36:56+01:00",
+  "generatedAt": "2026-12-26T17:41:53+01:00",
   "events": [
     {
       "date": "2026-12-26",
@@ -53,6 +53,19 @@
       "place": 2
     },
     {
+      "runnerId": "731778",
+      "name": "Andrzej GUŻ",
+      "ageGroup": "VM45-49",
+      "grades": [
+        71.78,
+        null,
+        null
+      ],
+      "sum": 71.78,
+      "count": 1,
+      "place": 3
+    },
+    {
       "runnerId": "9261244",
       "name": "Tomasz HENDRICH",
       "ageGroup": "VM50-54",
@@ -63,7 +76,7 @@
       ],
       "sum": 70.69,
       "count": 1,
-      "place": 3
+      "place": 4
     },
     {
       "runnerId": "10665723",
@@ -76,7 +89,7 @@
       ],
       "sum": 69.21,
       "count": 1,
-      "place": 4
+      "place": 5
     },
     {
       "runnerId": "6486563",
@@ -89,7 +102,7 @@
       ],
       "sum": 68.88,
       "count": 1,
-      "place": 5
+      "place": 6
     },
     {
       "runnerId": "7878913",
@@ -102,7 +115,7 @@
       ],
       "sum": 65.66,
       "count": 1,
-      "place": 6
+      "place": 7
     },
     {
       "runnerId": "5274840",
@@ -115,7 +128,7 @@
       ],
       "sum": 65.52,
       "count": 1,
-      "place": 7
+      "place": 8
     },
     {
       "runnerId": "6000070",
@@ -128,7 +141,7 @@
       ],
       "sum": 65.21,
       "count": 1,
-      "place": 8
+      "place": 9
     },
     {
       "runnerId": "1128164",
@@ -141,7 +154,7 @@
       ],
       "sum": 64.91,
       "count": 1,
-      "place": 9
+      "place": 10
     },
     {
       "runnerId": "2742990",
@@ -154,7 +167,7 @@
       ],
       "sum": 64.55,
       "count": 1,
-      "place": 10
+      "place": 11
     },
     {
       "runnerId": "4841872",
@@ -167,7 +180,7 @@
       ],
       "sum": 64.05,
       "count": 1,
-      "place": 11
+      "place": 12
     },
     {
       "runnerId": "771858",
@@ -180,7 +193,7 @@
       ],
       "sum": 62.61,
       "count": 1,
-      "place": 12
+      "place": 13
     },
     {
       "runnerId": "417244",
@@ -193,7 +206,7 @@
       ],
       "sum": 61.53,
       "count": 1,
-      "place": 13
+      "place": 14
     },
     {
       "runnerId": "568263",
@@ -206,7 +219,7 @@
       ],
       "sum": 60.76,
       "count": 1,
-      "place": 14
+      "place": 15
     },
     {
       "runnerId": "8047963",
@@ -219,7 +232,7 @@
       ],
       "sum": 60.63,
       "count": 1,
-      "place": 15
+      "place": 16
     },
     {
       "runnerId": "7520381",
@@ -232,7 +245,7 @@
       ],
       "sum": 60.57,
       "count": 1,
-      "place": 16
+      "place": 17
     },
     {
       "runnerId": "12040437",
@@ -245,7 +258,7 @@
       ],
       "sum": 60.54,
       "count": 1,
-      "place": 17
+      "place": 18
     },
     {
       "runnerId": "11761698",
@@ -258,7 +271,7 @@
       ],
       "sum": 59.38,
       "count": 1,
-      "place": 18
+      "place": 19
     },
     {
       "runnerId": "12423256",
@@ -271,7 +284,7 @@
       ],
       "sum": 59.09,
       "count": 1,
-      "place": 19
+      "place": 20
     },
     {
       "runnerId": "9616351",
@@ -284,7 +297,7 @@
       ],
       "sum": 58.81,
       "count": 1,
-      "place": 20
+      "place": 21
     },
     {
       "runnerId": "7933365",
@@ -297,7 +310,7 @@
       ],
       "sum": 57.58,
       "count": 1,
-      "place": 21
+      "place": 22
     },
     {
       "runnerId": "8565360",
@@ -310,7 +323,7 @@
       ],
       "sum": 57.15,
       "count": 1,
-      "place": 22
+      "place": 23
     },
     {
       "runnerId": "7522907",
@@ -323,7 +336,7 @@
       ],
       "sum": 56.65,
       "count": 1,
-      "place": 23
+      "place": 24
     },
     {
       "runnerId": "430893",
@@ -336,7 +349,7 @@
       ],
       "sum": 56.39,
       "count": 1,
-      "place": 24
+      "place": 25
     },
     {
       "runnerId": "4247924",
@@ -349,7 +362,7 @@
       ],
       "sum": 56.31,
       "count": 1,
-      "place": 25
+      "place": 26
     },
     {
       "runnerId": "7756807",
@@ -362,7 +375,7 @@
       ],
       "sum": 56.22,
       "count": 1,
-      "place": 26
+      "place": 27
     },
     {
       "runnerId": "10261877",
@@ -375,7 +388,7 @@
       ],
       "sum": 56.04,
       "count": 1,
-      "place": 27
+      "place": 28
     },
     {
       "runnerId": "10109997",
@@ -388,7 +401,7 @@
       ],
       "sum": 55.29,
       "count": 1,
-      "place": 28
+      "place": 29
     },
     {
       "runnerId": "7739670",
@@ -401,7 +414,7 @@
       ],
       "sum": 55.27,
       "count": 1,
-      "place": 29
+      "place": 30
     },
     {
       "runnerId": "400049",
@@ -414,7 +427,7 @@
       ],
       "sum": 54.83,
       "count": 1,
-      "place": 30
+      "place": 31
     },
     {
       "runnerId": "7922291",
@@ -427,7 +440,7 @@
       ],
       "sum": 53.74,
       "count": 1,
-      "place": 31
+      "place": 32
     },
     {
       "runnerId": "4119995",
@@ -440,7 +453,7 @@
       ],
       "sum": 53.35,
       "count": 1,
-      "place": 32
+      "place": 33
     },
     {
       "runnerId": "7512949",
@@ -453,7 +466,7 @@
       ],
       "sum": 52.98,
       "count": 1,
-      "place": 33
+      "place": 34
     },
     {
       "runnerId": "3231192",
@@ -466,7 +479,7 @@
       ],
       "sum": 52.89,
       "count": 1,
-      "place": 34
+      "place": 35
     },
     {
       "runnerId": "5091836",
@@ -479,7 +492,7 @@
       ],
       "sum": 52.7,
       "count": 1,
-      "place": 35
+      "place": 36
     },
     {
       "runnerId": "7726190",
@@ -492,7 +505,7 @@
       ],
       "sum": 52.23,
       "count": 1,
-      "place": 36
+      "place": 37
     },
     {
       "runnerId": "7517118",
@@ -505,7 +518,7 @@
       ],
       "sum": 51.98,
       "count": 1,
-      "place": 37
+      "place": 38
     },
     {
       "runnerId": "970489",
@@ -518,7 +531,7 @@
       ],
       "sum": 51.81,
       "count": 1,
-      "place": 38
+      "place": 39
     },
     {
       "runnerId": "9161948",
@@ -531,7 +544,7 @@
       ],
       "sum": 51.58,
       "count": 1,
-      "place": 39
+      "place": 40
     },
     {
       "runnerId": "8549019",
@@ -544,7 +557,7 @@
       ],
       "sum": 51.52,
       "count": 1,
-      "place": 40
+      "place": 41
     },
     {
       "runnerId": "8036705",
@@ -557,7 +570,7 @@
       ],
       "sum": 50.93,
       "count": 1,
-      "place": 41
+      "place": 42
     },
     {
       "runnerId": "8289018",
@@ -570,7 +583,7 @@
       ],
       "sum": 50.87,
       "count": 1,
-      "place": 42
+      "place": 43
     },
     {
       "runnerId": "8564476",
@@ -583,7 +596,7 @@
       ],
       "sum": 50.58,
       "count": 1,
-      "place": 43
+      "place": 44
     },
     {
       "runnerId": "7333731",
@@ -596,7 +609,7 @@
       ],
       "sum": 50.23,
       "count": 1,
-      "place": 44
+      "place": 45
     },
     {
       "runnerId": "366545",
@@ -609,7 +622,7 @@
       ],
       "sum": 50.03,
       "count": 1,
-      "place": 45
+      "place": 46
     },
     {
       "runnerId": "4844188",
@@ -622,7 +635,7 @@
       ],
       "sum": 49.34,
       "count": 1,
-      "place": 46
+      "place": 47
     },
     {
       "runnerId": "8470409",
@@ -635,7 +648,7 @@
       ],
       "sum": 48.98,
       "count": 1,
-      "place": 47
+      "place": 48
     },
     {
       "runnerId": "5525982",
@@ -648,7 +661,7 @@
       ],
       "sum": 48.39,
       "count": 1,
-      "place": 48
+      "place": 49
     },
     {
       "runnerId": "11581710",
@@ -661,7 +674,7 @@
       ],
       "sum": 48.35,
       "count": 1,
-      "place": 49
+      "place": 50
     },
     {
       "runnerId": "8153291",
@@ -674,7 +687,7 @@
       ],
       "sum": 48.02,
       "count": 1,
-      "place": 50
+      "place": 51
     },
     {
       "runnerId": "5536925",
@@ -687,7 +700,7 @@
       ],
       "sum": 47.95,
       "count": 1,
-      "place": 51
+      "place": 52
     },
     {
       "runnerId": "7568450",
@@ -700,7 +713,7 @@
       ],
       "sum": 47.67,
       "count": 1,
-      "place": 52
+      "place": 53
     },
     {
       "runnerId": "5220224",
@@ -713,7 +726,7 @@
       ],
       "sum": 47.62,
       "count": 1,
-      "place": 53
+      "place": 54
     },
     {
       "runnerId": "1338769",
@@ -726,7 +739,7 @@
       ],
       "sum": 47.45,
       "count": 1,
-      "place": 54
+      "place": 55
     },
     {
       "runnerId": "247656",
@@ -739,7 +752,7 @@
       ],
       "sum": 47.34,
       "count": 1,
-      "place": 55
+      "place": 56
     },
     {
       "runnerId": "6310268",
@@ -752,7 +765,7 @@
       ],
       "sum": 47.32,
       "count": 1,
-      "place": 56
+      "place": 57
     },
     {
       "runnerId": "7474692",
@@ -765,7 +778,7 @@
       ],
       "sum": 46.97,
       "count": 1,
-      "place": 57
+      "place": 58
     },
     {
       "runnerId": "7360381",
@@ -778,7 +791,7 @@
       ],
       "sum": 46.95,
       "count": 1,
-      "place": 58
+      "place": 59
     },
     {
       "runnerId": "10381189",
@@ -791,7 +804,7 @@
       ],
       "sum": 45.84,
       "count": 1,
-      "place": 59
+      "place": 60
     },
     {
       "runnerId": "8716816",
@@ -804,7 +817,7 @@
       ],
       "sum": 45.66,
       "count": 1,
-      "place": 60
+      "place": 61
     },
     {
       "runnerId": "7704331",
@@ -817,7 +830,7 @@
       ],
       "sum": 45.63,
       "count": 1,
-      "place": 61
+      "place": 62
     },
     {
       "runnerId": "1884943",
@@ -830,7 +843,7 @@
       ],
       "sum": 45.62,
       "count": 1,
-      "place": 62
+      "place": 63
     },
     {
       "runnerId": "8153288",
@@ -843,7 +856,7 @@
       ],
       "sum": 44.33,
       "count": 1,
-      "place": 63
+      "place": 64
     },
     {
       "runnerId": "12654550",
@@ -856,7 +869,7 @@
       ],
       "sum": 43.91,
       "count": 1,
-      "place": 64
+      "place": 65
     },
     {
       "runnerId": "7500404",
@@ -869,7 +882,7 @@
       ],
       "sum": 43.91,
       "count": 1,
-      "place": 65
+      "place": 66
     },
     {
       "runnerId": "3964840",
@@ -882,7 +895,7 @@
       ],
       "sum": 42.76,
       "count": 1,
-      "place": 66
+      "place": 67
     },
     {
       "runnerId": "5272371",
@@ -895,7 +908,7 @@
       ],
       "sum": 41.89,
       "count": 1,
-      "place": 67
+      "place": 68
     },
     {
       "runnerId": "7983466",
@@ -908,7 +921,7 @@
       ],
       "sum": 40.93,
       "count": 1,
-      "place": 68
+      "place": 69
     },
     {
       "runnerId": "12151690",
@@ -921,7 +934,7 @@
       ],
       "sum": 39.02,
       "count": 1,
-      "place": 69
+      "place": 70
     },
     {
       "runnerId": "8230910",
@@ -934,7 +947,7 @@
       ],
       "sum": 37.82,
       "count": 1,
-      "place": 70
+      "place": 71
     },
     {
       "runnerId": "12511570",
@@ -947,7 +960,7 @@
       ],
       "sum": 37.1,
       "count": 1,
-      "place": 71
+      "place": 72
     },
     {
       "runnerId": "3960315",
@@ -960,7 +973,7 @@
       ],
       "sum": 33.7,
       "count": 1,
-      "place": 72
+      "place": 73
     },
     {
       "runnerId": "7193931",
@@ -973,7 +986,7 @@
       ],
       "sum": 33.6,
       "count": 1,
-      "place": 73
+      "place": 74
     },
     {
       "runnerId": "9889848",
@@ -986,7 +999,7 @@
       ],
       "sum": 32.8,
       "count": 1,
-      "place": 74
+      "place": 75
     }
   ],
   "women": [
