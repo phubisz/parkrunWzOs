@@ -3,13 +3,13 @@
   "edition": 247,
   "date": "2026-12-26",
   "distanceKm": 5,
-  "generatedAt": "2026-12-26T10:13:14.428Z",
+  "generatedAt": "2026-12-26T14:51:06.941Z",
   "finishers": 120,
-  "men": 74,
+  "men": 75,
   "women": 42,
-  "unknown": 4,
-  "volunteers": 11,
-  "personalBests": 12,
+  "unknown": 3,
+  "volunteers": 12,
+  "personalBests": 13,
   "firstTimers": 9,
   "caption": "",
   "milestones": [
@@ -83,6 +83,7 @@
     }
   ],
   "newPBs": [
+    "Andrzej GUŻ",
     "Łukasz TABACZYŃSKI",
     "Gertjan MEIJERINK",
     "Robert SZKLARZ",
@@ -107,6 +108,7 @@
     "Bogumiła CIROCKA",
     "Bożena KUJAWSKA-KAPISZKA",
     "Małgorzata MACIERZANKA",
+    "Ewa NOWACZYK",
     "Adam SENGER"
   ]
 }
