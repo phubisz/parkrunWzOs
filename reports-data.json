@@ -3,52 +3,35 @@
         "Name": "Andrzej MIARCZYŃSKI",
         "RunnerID": "7524336",
         "Report_Title": "200 Runs",
-        "num_of_visits": 7,
+        "num_of_visits": 6,
         "Report_Template": "DYPLOMB200.png",
-        "CelebDate": "26.12.2026",
+        "CelebDate": "02.01.2027",
         "FirstOpportunity": "12.12.2026"
     },
     {
-        "Name": "Nikodem TABACZYŃSKI",
-        "RunnerID": "8153291",
-        "Report_Title": "50 Runs",
+        "Name": "Daniel SKRZYPKOWSKI",
+        "RunnerID": "2087314",
+        "Report_Title": "400 Runs",
+        "num_of_visits": 4,
+        "Report_Template": "DYPLOMB400.png",
+        "CelebDate": "02.01.2027"
+    },
+    {
+        "Name": "Elżbieta TOMPOROWSKA",
+        "RunnerID": "4430691",
+        "Report_Title": "25 Runs",
         "num_of_visits": 3,
-        "Report_Template": "DYPLOMB50.png",
-        "CelebDate": "26.12.2026"
+        "Report_Template": "DYPLOMB25.png",
+        "CelebDate": "02.01.2027"
     },
     {
         "Name": "Gregory LEIGHTON",
         "RunnerID": "7739680",
         "Report_Title": "100 Runs",
-        "num_of_visits": 3,
-        "Report_Template": "DYPLOMB100.png",
-        "CelebDate": "26.12.2026",
-        "FirstOpportunity": "19.12.2026"
-    },
-    {
-        "Name": "Malgorzata PRUŚ",
-        "RunnerID": "2401227",
-        "Report_Title": "25 Runs",
         "num_of_visits": 2,
-        "Report_Template": "DYPLOMB25.png",
-        "CelebDate": "26.12.2026",
-        "FirstOpportunity": "12.12.2026"
-    },
-    {
-        "Name": "Rafał LEMANCZYK",
-        "RunnerID": "8768402",
-        "Report_Title": "25 Runs",
-        "num_of_visits": 1,
-        "Report_Template": "DYPLOMB25.png",
-        "CelebDate": "26.12.2026"
-    },
-    {
-        "Name": "Roman KRAJNIEWSKI",
-        "RunnerID": "727530",
-        "Report_Title": "250 Runs",
-        "num_of_visits": 1,
-        "Report_Template": "DYPLOMB250.png",
-        "CelebDate": "26.12.2026"
+        "Report_Template": "DYPLOMB100.png",
+        "CelebDate": "02.01.2027",
+        "FirstOpportunity": "19.12.2026"
     },
     {
         "Name": "Franciszek KOWALSKI",
@@ -56,15 +39,15 @@
         "Report_Title": "10 Runs",
         "num_of_visits": 1,
         "Report_Template": "DYPLOMB10.png",
-        "CelebDate": "26.12.2026",
+        "CelebDate": "02.01.2027",
         "FirstOpportunity": "31.10.2026"
     },
     {
-        "Name": "Monika POPÓW-SZCZYPIOROWSKA",
-        "RunnerID": "8916307",
+        "Name": "Arkadiusz LEWIŃSKI",
+        "RunnerID": "8850612",
         "Report_Title": "50 Runs",
         "num_of_visits": 1,
         "Report_Template": "DYPLOMB50.png",
-        "CelebDate": "26.12.2026"
+        "CelebDate": "02.01.2027"
     }
 ]
