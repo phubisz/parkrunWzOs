@@ -1,115 +1,112 @@
 {
   "event": "parkrun Wzniesienie Osowy",
-  "edition": 246,
-  "date": "2026-12-19",
+  "edition": 247,
+  "date": "2026-12-26",
   "distanceKm": 5,
-  "generatedAt": "2026-12-19T22:01:18.258Z",
-  "finishers": 86,
-  "men": 53,
-  "women": 33,
-  "unknown": 0,
-  "volunteers": 19,
-  "personalBests": 2,
-  "firstTimers": 5,
+  "generatedAt": "2026-12-26T10:13:14.428Z",
+  "finishers": 120,
+  "men": 74,
+  "women": 42,
+  "unknown": 4,
+  "volunteers": 11,
+  "personalBests": 12,
+  "firstTimers": 9,
   "caption": "",
   "milestones": [
     {
-      "count": 10,
-      "name": "Antonina MAKOWSKA",
-      "kind": "inne"
-    },
-    {
       "count": 25,
-      "name": "Agnieszka ZAKRZEWSKA",
+      "name": "Malgorzata PRUŚ",
       "kind": "parkrun"
     },
     {
-      "count": 100,
-      "name": "Aleksandra KOWALSKA",
+      "count": 50,
+      "name": "Nikodem TABACZYŃSKI",
       "kind": "parkrun"
     }
   ],
   "fastest": [
     {
-      "name": "Franciszek BAGINSKI",
+      "name": "Daniel SKRZYPKOWSKI",
       "sex": "M",
-      "time": "19:13",
-      "ageGroup": "JM15-17",
-      "ageGrade": 72.42
+      "time": "19:32",
+      "ageGroup": "VM50-54",
+      "ageGrade": 77.99
     },
     {
-      "name": "Joanna DZIEWIATOWSKA",
+      "name": "Agnieszka ADAMOWICZ",
       "sex": "F",
-      "time": "25:41",
-      "ageGroup": "VW50-54",
-      "ageGrade": 66.9
+      "time": "25:23",
+      "ageGroup": "VW55-59",
+      "ageGrade": 70.39
     }
   ],
   "bestAgeGrade": [
     {
-      "name": "Franciszek BAGINSKI",
+      "name": "Daniel SKRZYPKOWSKI",
       "sex": "M",
-      "time": "19:13",
-      "ageGroup": "JM15-17",
-      "ageGrade": 72.42
+      "time": "19:32",
+      "ageGroup": "VM50-54",
+      "ageGrade": 77.99
     },
     {
-      "name": "Joanna DZIEWIATOWSKA",
+      "name": "Agnieszka ADAMOWICZ",
       "sex": "F",
-      "time": "25:41",
-      "ageGroup": "VW50-54",
-      "ageGrade": 66.9
+      "time": "25:23",
+      "ageGroup": "VW55-59",
+      "ageGrade": 70.39
     }
   ],
   "mostParkruns": [
     {
-      "name": "Jarek SKOPCZYŃSKI",
-      "sex": "M",
-      "runs": 392
+      "name": "Sylwia MROCZEK",
+      "sex": "F",
+      "runs": 465
     },
     {
-      "name": "Janek SKOPCZYŃSKI",
+      "name": "Leszek NASTROŻNY",
       "sex": "M",
-      "runs": 383
+      "runs": 436
     }
   ],
   "mostVolunteerCredits": [
     {
       "name": "Adam JODKO-NARKIEWICZ",
-      "credits": 240
+      "credits": 241
     },
     {
       "name": "Małgorzata MACIERZANKA",
-      "credits": 236
+      "credits": 237
     },
     {
-      "name": "Łukasz GOŁASZEWSKI",
-      "credits": 217
+      "name": "Michał ABRAMOWICZ",
+      "credits": 160
     }
   ],
   "newPBs": [
+    "Łukasz TABACZYŃSKI",
+    "Gertjan MEIJERINK",
+    "Robert SZKLARZ",
     "Artur FELDZENSZTAJN",
-    "Michał NOWACZYK"
+    "Michał NOWACZYK",
+    "Piotr CHARA",
+    "Tomasz MUSIELAK",
+    "Agnieszka WOJCIECHOWSKA",
+    "Krzysztof DYDYMSKI",
+    "Anna KLEKOTKO",
+    "Monika DYDYMSKA",
+    "Dorota BĄBA"
   ],
   "volunteerList": [
     "Sławomir PIETKUN",
-    "Jerzy DANIELEWICZ",
-    "Justyna DANIELEWICZ",
-    "Krzysztof ITRICH",
-    "Łukasz GOŁASZEWSKI",
-    "Michał ABRAMOWICZ",
-    "Łukasz BANIAK",
-    "Marian KOSZAŁKA",
-    "Bożena KUJAWSKA-KAPISZKA",
-    "Przemysław HUBISZ",
-    "Magda IWANOWICZ",
-    "Jarosław PIWOWARSKI",
-    "Małgorzata DANIELEWICZ",
     "Adam JODKO-NARKIEWICZ",
-    "Piotr KAPISZKA",
+    "Agata WAŻNA",
+    "Yeseniia KLYMKO",
+    "Maja SKRZYPKOWSKA",
+    "Michał ABRAMOWICZ",
+    "Przemysław HUBISZ",
+    "Bogumiła CIROCKA",
+    "Bożena KUJAWSKA-KAPISZKA",
     "Małgorzata MACIERZANKA",
-    "Antonina MAKOWSKA",
-    "Marcin SKŁODOWSKI",
-    "Weronika WOJNAROWSKA"
+    "Adam SENGER"
   ]
 }
