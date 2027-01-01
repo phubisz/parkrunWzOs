@@ -1,19 +1,42 @@
 [
     {
-        "Name": "Andrzej MIARCZYŃSKI",
-        "RunnerID": "7524336",
-        "Report_Title": "200 Runs",
-        "num_of_visits": 6,
-        "Report_Template": "DYPLOMB200.png",
-        "CelebDate": "02.01.2027",
-        "FirstOpportunity": "12.12.2026"
+        "Name": "Marcin DANIELEWICZ",
+        "RunnerID": "12151690",
+        "Report_Title": "25 Runs",
+        "num_of_visits": 9,
+        "Report_Template": "DYPLOMB25.png",
+        "CelebDate": "02.01.2027"
     },
     {
-        "Name": "Daniel SKRZYPKOWSKI",
-        "RunnerID": "2087314",
-        "Report_Title": "400 Runs",
-        "num_of_visits": 4,
-        "Report_Template": "DYPLOMB400.png",
+        "Name": "Andrzej MIARCZYŃSKI",
+        "RunnerID": "7524336",
+        "Report_Title": "200 Wolo",
+        "num_of_visits": 7,
+        "Report_Template": "DYPLOMW200.png",
+        "CelebDate": "02.01.2027"
+    },
+    {
+        "Name": "Marian KURAJK",
+        "RunnerID": "5272371",
+        "Report_Title": "250 Runs",
+        "num_of_visits": 7,
+        "Report_Template": "DYPLOMB250.png",
+        "CelebDate": "02.01.2027"
+    },
+    {
+        "Name": "Michał BŁAWAT",
+        "RunnerID": "12040437",
+        "Report_Title": "25 Runs",
+        "num_of_visits": 7,
+        "Report_Template": "DYPLOMB25.png",
+        "CelebDate": "02.01.2027"
+    },
+    {
+        "Name": "Bartosz NAPOLSKI",
+        "RunnerID": "4247924",
+        "Report_Title": "25 Runs",
+        "num_of_visits": 6,
+        "Report_Template": "DYPLOMB25.png",
         "CelebDate": "02.01.2027"
     },
     {
@@ -34,13 +57,12 @@
         "FirstOpportunity": "19.12.2026"
     },
     {
-        "Name": "Franciszek KOWALSKI",
-        "RunnerID": "10169200",
-        "Report_Title": "10 Runs",
-        "num_of_visits": 1,
-        "Report_Template": "DYPLOMB10.png",
-        "CelebDate": "02.01.2027",
-        "FirstOpportunity": "31.10.2026"
+        "Name": "Aleksandra ŚWITOŃSKA",
+        "RunnerID": "8065528",
+        "Report_Title": "25 Runs",
+        "num_of_visits": 2,
+        "Report_Template": "DYPLOMB25.png",
+        "CelebDate": "02.01.2027"
     },
     {
         "Name": "Arkadiusz LEWIŃSKI",
