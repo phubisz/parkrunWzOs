@@ -1,114 +1,103 @@
 {
   "event": "parkrun Wzniesienie Osowy",
-  "edition": 247,
-  "date": "2026-12-26",
+  "edition": 248,
+  "date": "2027-01-01",
   "distanceKm": 5,
-  "generatedAt": "2026-12-26T14:51:06.941Z",
-  "finishers": 120,
-  "men": 75,
-  "women": 42,
-  "unknown": 3,
-  "volunteers": 12,
-  "personalBests": 13,
-  "firstTimers": 9,
+  "generatedAt": "2027-01-01T09:40:06.133Z",
+  "finishers": 89,
+  "men": 58,
+  "women": 29,
+  "unknown": 2,
+  "volunteers": 21,
+  "personalBests": 4,
+  "firstTimers": 2,
   "caption": "",
-  "milestones": [
-    {
-      "count": 25,
-      "name": "Malgorzata PRUŚ",
-      "kind": "parkrun"
-    },
-    {
-      "count": 50,
-      "name": "Nikodem TABACZYŃSKI",
-      "kind": "parkrun"
-    }
-  ],
+  "milestones": [],
   "fastest": [
     {
-      "name": "Daniel SKRZYPKOWSKI",
+      "name": "Łukasz STACHOWIAK",
       "sex": "M",
-      "time": "19:32",
-      "ageGroup": "VM50-54",
-      "ageGrade": 77.99
+      "time": "19:19",
+      "ageGroup": "VM35-39",
+      "ageGrade": 69.63
     },
     {
-      "name": "Agnieszka ADAMOWICZ",
+      "name": "Weronika WOJNAROWSKA",
       "sex": "F",
-      "time": "25:23",
-      "ageGroup": "VW55-59",
-      "ageGrade": 70.39
+      "time": "24:14",
+      "ageGroup": "VW40-44",
+      "ageGrade": 63.48
     }
   ],
   "bestAgeGrade": [
     {
       "name": "Daniel SKRZYPKOWSKI",
       "sex": "M",
-      "time": "19:32",
+      "time": "19:36",
       "ageGroup": "VM50-54",
-      "ageGrade": 77.99
+      "ageGrade": 77.72
     },
     {
       "name": "Agnieszka ADAMOWICZ",
       "sex": "F",
-      "time": "25:23",
+      "time": "25:58",
       "ageGroup": "VW55-59",
-      "ageGrade": 70.39
+      "ageGrade": 68.81
     }
   ],
   "mostParkruns": [
     {
-      "name": "Sylwia MROCZEK",
-      "sex": "F",
-      "runs": 465
+      "name": "Kazimierz MAJNA",
+      "sex": "M",
+      "runs": 518
     },
     {
-      "name": "Leszek NASTROŻNY",
+      "name": "Daniel SKRZYPKOWSKI",
       "sex": "M",
-      "runs": 436
+      "runs": 400
     }
   ],
   "mostVolunteerCredits": [
     {
-      "name": "Adam JODKO-NARKIEWICZ",
-      "credits": 241
-    },
-    {
       "name": "Małgorzata MACIERZANKA",
-      "credits": 237
+      "credits": 238
     },
     {
-      "name": "Michał ABRAMOWICZ",
-      "credits": 160
+      "name": "Andrzej MIARCZYŃSKI",
+      "credits": 199
+    },
+    {
+      "name": "Magda IWANOWICZ",
+      "credits": 162
     }
   ],
   "newPBs": [
-    "Andrzej GUŻ",
-    "Łukasz TABACZYŃSKI",
-    "Gertjan MEIJERINK",
-    "Robert SZKLARZ",
-    "Artur FELDZENSZTAJN",
-    "Michał NOWACZYK",
-    "Piotr CHARA",
-    "Tomasz MUSIELAK",
-    "Agnieszka WOJCIECHOWSKA",
-    "Krzysztof DYDYMSKI",
+    "Miłosz FRANKIEWICZ",
     "Anna KLEKOTKO",
-    "Monika DYDYMSKA",
-    "Dorota BĄBA"
+    "Yeseniia KLYMKO",
+    "Aleksandra ŚWITOŃSKA"
   ],
   "volunteerList": [
-    "Sławomir PIETKUN",
-    "Adam JODKO-NARKIEWICZ",
-    "Agata WAŻNA",
-    "Yeseniia KLYMKO",
-    "Maja SKRZYPKOWSKA",
+    "Marcin SKŁODOWSKI",
+    "Jerzy DANIELEWICZ",
+    "Justyna DANIELEWICZ",
+    "Jan KLEKOTKO",
+    "Stanisław ŚWIGOST",
+    "Marian KOSZAŁKA",
     "Michał ABRAMOWICZ",
-    "Przemysław HUBISZ",
-    "Bogumiła CIROCKA",
-    "Bożena KUJAWSKA-KAPISZKA",
+    "Łukasz BANIAK",
+    "Rafał REDZIMSKI",
+    "Andrzej MIARCZYŃSKI",
+    "Adam BARTKOWIAK",
+    "Agata BARTKOWIAK",
+    "Tymon BARTKOWIAK",
+    "Agnieszka GRABOWSKA",
+    "Weronika WOJNAROWSKA",
+    "Magda IWANOWICZ",
+    "Jarosław PIWOWARSKI",
+    "Małgorzata DANIELEWICZ",
+    "Franciszek KLEKOTKO",
     "Małgorzata MACIERZANKA",
-    "Ewa NOWACZYK",
-    "Adam SENGER"
+    "Sławomir PIETKUN"
   ]
 }
