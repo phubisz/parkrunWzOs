@@ -3,12 +3,12 @@
   "edition": 248,
   "date": "2027-01-01",
   "distanceKm": 5,
-  "generatedAt": "2027-01-01T09:40:06.133Z",
+  "generatedAt": "2027-01-02T09:40:07.846Z",
   "finishers": 89,
   "men": 58,
   "women": 29,
   "unknown": 2,
-  "volunteers": 21,
+  "volunteers": 24,
   "personalBests": 4,
   "firstTimers": 2,
   "caption": "",
@@ -59,16 +59,16 @@
   ],
   "mostVolunteerCredits": [
     {
+      "name": "Adam JODKO-NARKIEWICZ",
+      "credits": 242
+    },
+    {
       "name": "Małgorzata MACIERZANKA",
       "credits": 238
     },
     {
       "name": "Andrzej MIARCZYŃSKI",
       "credits": 199
-    },
-    {
-      "name": "Magda IWANOWICZ",
-      "credits": 162
     }
   ],
   "newPBs": [
@@ -83,10 +83,11 @@
     "Justyna DANIELEWICZ",
     "Jan KLEKOTKO",
     "Stanisław ŚWIGOST",
-    "Marian KOSZAŁKA",
     "Michał ABRAMOWICZ",
     "Łukasz BANIAK",
+    "Marian KOSZAŁKA",
     "Rafał REDZIMSKI",
+    "Bogumiła CIROCKA",
     "Andrzej MIARCZYŃSKI",
     "Adam BARTKOWIAK",
     "Agata BARTKOWIAK",
@@ -96,6 +97,8 @@
     "Magda IWANOWICZ",
     "Jarosław PIWOWARSKI",
     "Małgorzata DANIELEWICZ",
+    "Przemysław HUBISZ",
+    "Adam JODKO-NARKIEWICZ",
     "Franciszek KLEKOTKO",
     "Małgorzata MACIERZANKA",
     "Sławomir PIETKUN"
