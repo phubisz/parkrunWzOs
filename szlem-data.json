@@ -7,7 +7,7 @@
     "Trzy parkruny, jedna klasyfikacja Open liczona wg współczynnika wieku oddzielnie dla K i M.",
     "Terminy spotkań: 26.12.2026, 01.01.2027, 02.01.2027"
   ],
-  "generatedAt": "2027-01-01T10:52:59+01:00",
+  "generatedAt": "2027-01-02T10:52:31+01:00",
   "events": [
     {
       "date": "2026-12-26",
@@ -21,8 +21,8 @@
     },
     {
       "date": "2027-01-02",
-      "event": null,
-      "held": false
+      "event": 249,
+      "held": true
     }
   ],
   "men": [
@@ -33,10 +33,10 @@
       "grades": [
         77.99,
         77.72,
-        null
+        78.19
       ],
-      "sum": 155.71,
-      "count": 2,
+      "sum": 233.9,
+      "count": 3,
       "place": 1
     },
     {
@@ -46,10 +46,10 @@
       "grades": [
         69.21,
         68.24,
-        null
+        68.86
       ],
-      "sum": 137.45,
-      "count": 2,
+      "sum": 206.31,
+      "count": 3,
       "place": 2
     },
     {
@@ -59,10 +59,10 @@
       "grades": [
         70.69,
         64.5,
-        null
+        68.6
       ],
-      "sum": 135.19,
-      "count": 2,
+      "sum": 203.79,
+      "count": 3,
       "place": 3
     },
     {
@@ -72,24 +72,11 @@
       "grades": [
         64.55,
         64.18,
-        null
+        65.42
       ],
-      "sum": 128.73,
-      "count": 2,
+      "sum": 194.15,
+      "count": 3,
       "place": 4
-    },
-    {
-      "runnerId": "5274840",
-      "name": "Michał ABRAMOWICZ",
-      "ageGroup": "VM40-44",
-      "grades": [
-        65.52,
-        63.19,
-        null
-      ],
-      "sum": 128.71,
-      "count": 2,
-      "place": 5
     },
     {
       "runnerId": "6000070",
@@ -98,24 +85,24 @@
       "grades": [
         65.21,
         63.48,
-        null
+        65.26
       ],
-      "sum": 128.69,
-      "count": 2,
-      "place": 6
+      "sum": 193.95,
+      "count": 3,
+      "place": 5
     },
     {
-      "runnerId": "771858",
-      "name": "Krzysztof ITRICH",
-      "ageGroup": "VM35-39",
+      "runnerId": "5274840",
+      "name": "Michał ABRAMOWICZ",
+      "ageGroup": "VM40-44",
       "grades": [
-        62.61,
-        60.18,
-        null
+        65.52,
+        63.19,
+        63.59
       ],
-      "sum": 122.79,
-      "count": 2,
-      "place": 7
+      "sum": 192.3,
+      "count": 3,
+      "place": 6
     },
     {
       "runnerId": "4841872",
@@ -124,10 +111,23 @@
       "grades": [
         64.05,
         58.66,
-        null
+        65.24
       ],
-      "sum": 122.71,
-      "count": 2,
+      "sum": 187.95,
+      "count": 3,
+      "place": 7
+    },
+    {
+      "runnerId": "771858",
+      "name": "Krzysztof ITRICH",
+      "ageGroup": "VM35-39",
+      "grades": [
+        62.61,
+        60.18,
+        61.79
+      ],
+      "sum": 184.58,
+      "count": 3,
       "place": 8
     },
     {
@@ -137,24 +137,11 @@
       "grades": [
         60.54,
         58.49,
-        null
+        62.56
       ],
-      "sum": 119.03,
-      "count": 2,
+      "sum": 181.59,
+      "count": 3,
       "place": 9
-    },
-    {
-      "runnerId": "12423256",
-      "name": "Artur FELDZENSZTAJN",
-      "ageGroup": "VM35-39",
-      "grades": [
-        59.09,
-        57.6,
-        null
-      ],
-      "sum": 116.69,
-      "count": 2,
-      "place": 10
     },
     {
       "runnerId": "417244",
@@ -163,24 +150,24 @@
       "grades": [
         61.53,
         54.5,
-        null
+        64.99
       ],
-      "sum": 116.03,
-      "count": 2,
-      "place": 11
+      "sum": 181.02,
+      "count": 3,
+      "place": 10
     },
     {
-      "runnerId": "7522907",
-      "name": "Stanisław ŚWIGOST",
-      "ageGroup": "VM45-49",
+      "runnerId": "12423256",
+      "name": "Artur FELDZENSZTAJN",
+      "ageGroup": "VM35-39",
       "grades": [
-        56.65,
-        57.99,
-        null
+        59.09,
+        57.6,
+        57.89
       ],
-      "sum": 114.64,
-      "count": 2,
-      "place": 12
+      "sum": 174.58,
+      "count": 3,
+      "place": 11
     },
     {
       "runnerId": "8565360",
@@ -189,11 +176,11 @@
       "grades": [
         57.15,
         56.8,
-        null
+        60.17
       ],
-      "sum": 113.95,
-      "count": 2,
-      "place": 13
+      "sum": 174.12,
+      "count": 3,
+      "place": 12
     },
     {
       "runnerId": "4247924",
@@ -202,11 +189,11 @@
       "grades": [
         56.31,
         55.59,
-        null
+        55.71
       ],
-      "sum": 111.9,
-      "count": 2,
-      "place": 14
+      "sum": 167.61,
+      "count": 3,
+      "place": 13
     },
     {
       "runnerId": "10261877",
@@ -215,11 +202,11 @@
       "grades": [
         56.04,
         54.81,
-        null
+        54.34
       ],
-      "sum": 110.85,
-      "count": 2,
-      "place": 15
+      "sum": 165.19,
+      "count": 3,
+      "place": 14
     },
     {
       "runnerId": "400049",
@@ -228,11 +215,11 @@
       "grades": [
         54.83,
         55.11,
-        null
+        54.87
       ],
-      "sum": 109.94,
-      "count": 2,
-      "place": 16
+      "sum": 164.81,
+      "count": 3,
+      "place": 15
     },
     {
       "runnerId": "10109997",
@@ -241,11 +228,11 @@
       "grades": [
         55.29,
         54.31,
-        null
+        54.87
       ],
-      "sum": 109.6,
-      "count": 2,
-      "place": 17
+      "sum": 164.47,
+      "count": 3,
+      "place": 16
     },
     {
       "runnerId": "7520381",
@@ -254,10 +241,23 @@
       "grades": [
         60.57,
         48.17,
-        null
+        55.34
       ],
-      "sum": 108.74,
-      "count": 2,
+      "sum": 164.08,
+      "count": 3,
+      "place": 17
+    },
+    {
+      "runnerId": "9161948",
+      "name": "Waldemar SZUMSKI",
+      "ageGroup": "VM45-49",
+      "grades": [
+        51.58,
+        51.12,
+        53.23
+      ],
+      "sum": 155.93,
+      "count": 3,
       "place": 18
     },
     {
@@ -267,23 +267,23 @@
       "grades": [
         51.81,
         50.95,
-        null
+        52.12
       ],
-      "sum": 102.76,
-      "count": 2,
+      "sum": 154.88,
+      "count": 3,
       "place": 19
     },
     {
-      "runnerId": "9161948",
-      "name": "Waldemar SZUMSKI",
-      "ageGroup": "VM45-49",
+      "runnerId": "1338769",
+      "name": "Oktawiusz PORAŃSKI",
+      "ageGroup": "VM50-54",
       "grades": [
-        51.58,
-        51.12,
-        null
+        47.45,
+        48.79,
+        55.49
       ],
-      "sum": 102.7,
-      "count": 2,
+      "sum": 151.73,
+      "count": 3,
       "place": 20
     },
     {
@@ -293,11 +293,258 @@
       "grades": [
         50.58,
         51.47,
-        null
+        48.52
       ],
-      "sum": 102.05,
-      "count": 2,
+      "sum": 150.57,
+      "count": 3,
       "place": 21
+    },
+    {
+      "runnerId": "7522907",
+      "name": "Stanisław ŚWIGOST",
+      "ageGroup": "VM45-49",
+      "grades": [
+        56.65,
+        57.99,
+        30.44
+      ],
+      "sum": 145.08,
+      "count": 3,
+      "place": 22
+    },
+    {
+      "runnerId": "731778",
+      "name": "Andrzej GUŻ",
+      "ageGroup": "VM45-49",
+      "grades": [
+        71.78,
+        null,
+        71.18
+      ],
+      "sum": 142.96,
+      "count": 2,
+      "place": 23
+    },
+    {
+      "runnerId": "366545",
+      "name": "Jarek SKOPCZYŃSKI",
+      "ageGroup": "VM45-49",
+      "grades": [
+        50.03,
+        45.27,
+        47.36
+      ],
+      "sum": 142.66,
+      "count": 3,
+      "place": 24
+    },
+    {
+      "runnerId": "5536925",
+      "name": "Łukasz BANIAK",
+      "ageGroup": "VM40-44",
+      "grades": [
+        47.95,
+        46.71,
+        44.49
+      ],
+      "sum": 139.15,
+      "count": 3,
+      "place": 25
+    },
+    {
+      "runnerId": "7360381",
+      "name": "Przemysław HUBISZ",
+      "ageGroup": "VM40-44",
+      "grades": [
+        46.95,
+        46.35,
+        45.2
+      ],
+      "sum": 138.5,
+      "count": 3,
+      "place": 26
+    },
+    {
+      "runnerId": "7763924",
+      "name": "Michał BARTKOWIAK",
+      "ageGroup": "VM35-39",
+      "grades": [
+        null,
+        67.52,
+        68.61
+      ],
+      "sum": 136.13,
+      "count": 2,
+      "place": 27
+    },
+    {
+      "runnerId": "8716816",
+      "name": "Marcin SZWARC",
+      "ageGroup": "VM40-44",
+      "grades": [
+        45.66,
+        44.51,
+        42.57
+      ],
+      "sum": 132.74,
+      "count": 3,
+      "place": 28
+    },
+    {
+      "runnerId": "7878913",
+      "name": "Ryszard CICHY",
+      "ageGroup": "VM65-69",
+      "grades": [
+        65.66,
+        null,
+        67.04
+      ],
+      "sum": 132.7,
+      "count": 2,
+      "place": 29
+    },
+    {
+      "runnerId": "7500404",
+      "name": "Krzysztof STYPUŁKOWSKI",
+      "ageGroup": "SM30-34",
+      "grades": [
+        43.91,
+        41.85,
+        44.79
+      ],
+      "sum": 130.55,
+      "count": 3,
+      "place": 30
+    },
+    {
+      "runnerId": "8058150",
+      "name": "Tymon BARTKOWIAK",
+      "ageGroup": "JM11-14",
+      "grades": [
+        null,
+        63.18,
+        65.2
+      ],
+      "sum": 128.38,
+      "count": 2,
+      "place": 31
+    },
+    {
+      "runnerId": "9889848",
+      "name": "Paweł ROLBIECKI",
+      "ageGroup": "VM40-44",
+      "grades": [
+        32.8,
+        47.62,
+        47.23
+      ],
+      "sum": 127.65,
+      "count": 3,
+      "place": 32
+    },
+    {
+      "runnerId": "8230910",
+      "name": "Maciej Świętopełk TROJANOWSKI",
+      "ageGroup": "SM30-34",
+      "grades": [
+        37.82,
+        44.06,
+        44.67
+      ],
+      "sum": 126.55,
+      "count": 3,
+      "place": 33
+    },
+    {
+      "runnerId": "5272371",
+      "name": "Marian KURAJK",
+      "ageGroup": "VM70-74",
+      "grades": [
+        41.89,
+        42.42,
+        41.99
+      ],
+      "sum": 126.3,
+      "count": 3,
+      "place": 34
+    },
+    {
+      "runnerId": "7983466",
+      "name": "Oskar RAPALSKI",
+      "ageGroup": "SM30-34",
+      "grades": [
+        40.93,
+        41.5,
+        41.77
+      ],
+      "sum": 124.2,
+      "count": 3,
+      "place": 35
+    },
+    {
+      "runnerId": "12151690",
+      "name": "Marcin DANIELEWICZ",
+      "ageGroup": "VM35-39",
+      "grades": [
+        39.02,
+        39.94,
+        41.96
+      ],
+      "sum": 120.92,
+      "count": 3,
+      "place": 36
+    },
+    {
+      "runnerId": "692577",
+      "name": "Adam JODKO-NARKIEWICZ",
+      "ageGroup": "VM45-49",
+      "grades": [
+        null,
+        45.73,
+        69.85
+      ],
+      "sum": 115.58,
+      "count": 2,
+      "place": 37
+    },
+    {
+      "runnerId": "7933365",
+      "name": "Jan KAMIŃSKI",
+      "ageGroup": "VM70-74",
+      "grades": [
+        57.58,
+        null,
+        57.25
+      ],
+      "sum": 114.83,
+      "count": 2,
+      "place": 38
+    },
+    {
+      "runnerId": "7739670",
+      "name": "Jacek PORTEE",
+      "ageGroup": "VM55-59",
+      "grades": [
+        55.27,
+        null,
+        49.55
+      ],
+      "sum": 104.82,
+      "count": 2,
+      "place": 39
+    },
+    {
+      "runnerId": "8595153",
+      "name": "Krzysztof SOBIESKI",
+      "ageGroup": "SM30-34",
+      "grades": [
+        null,
+        50.52,
+        52.6
+      ],
+      "sum": 103.12,
+      "count": 2,
+      "place": 40
     },
     {
       "runnerId": "7726190",
@@ -310,7 +557,7 @@
       ],
       "sum": 100.84,
       "count": 2,
-      "place": 22
+      "place": 41
     },
     {
       "runnerId": "7922291",
@@ -323,59 +570,33 @@
       ],
       "sum": 98.97,
       "count": 2,
-      "place": 23
+      "place": 42
     },
     {
-      "runnerId": "1338769",
-      "name": "Oktawiusz PORAŃSKI",
-      "ageGroup": "VM50-54",
+      "runnerId": "7497541",
+      "name": "Artur SZULC",
+      "ageGroup": "VM55-59",
       "grades": [
-        47.45,
-        48.79,
-        null
+        null,
+        44.9,
+        48.63
       ],
-      "sum": 96.24,
+      "sum": 93.53,
       "count": 2,
-      "place": 24
+      "place": 43
     },
     {
-      "runnerId": "366545",
-      "name": "Jarek SKOPCZYŃSKI",
+      "runnerId": "5525982",
+      "name": "Michael LASKOWSKI",
       "ageGroup": "VM45-49",
       "grades": [
-        50.03,
-        45.27,
-        null
+        48.39,
+        null,
+        45.13
       ],
-      "sum": 95.3,
+      "sum": 93.52,
       "count": 2,
-      "place": 25
-    },
-    {
-      "runnerId": "5536925",
-      "name": "Łukasz BANIAK",
-      "ageGroup": "VM40-44",
-      "grades": [
-        47.95,
-        46.71,
-        null
-      ],
-      "sum": 94.66,
-      "count": 2,
-      "place": 26
-    },
-    {
-      "runnerId": "7360381",
-      "name": "Przemysław HUBISZ",
-      "ageGroup": "VM40-44",
-      "grades": [
-        46.95,
-        46.35,
-        null
-      ],
-      "sum": 93.3,
-      "count": 2,
-      "place": 27
+      "place": 44
     },
     {
       "runnerId": "6310268",
@@ -388,7 +609,7 @@
       ],
       "sum": 93.09,
       "count": 2,
-      "place": 28
+      "place": 45
     },
     {
       "runnerId": "7474692",
@@ -401,7 +622,7 @@
       ],
       "sum": 91.93,
       "count": 2,
-      "place": 29
+      "place": 46
     },
     {
       "runnerId": "7704331",
@@ -414,98 +635,46 @@
       ],
       "sum": 91.72,
       "count": 2,
-      "place": 30
+      "place": 47
     },
     {
-      "runnerId": "8716816",
-      "name": "Marcin SZWARC",
-      "ageGroup": "VM40-44",
+      "runnerId": "11685469",
+      "name": "Robert NAPIÓRKOWSKI",
+      "ageGroup": "VM45-49",
       "grades": [
-        45.66,
-        44.51,
-        null
+        null,
+        42.98,
+        45.15
       ],
-      "sum": 90.17,
+      "sum": 88.13,
       "count": 2,
-      "place": 31
+      "place": 48
     },
     {
-      "runnerId": "7500404",
-      "name": "Krzysztof STYPUŁKOWSKI",
+      "runnerId": "12654550",
+      "name": "Jake JOHNSTONE",
       "ageGroup": "SM30-34",
       "grades": [
         43.91,
-        41.85,
-        null
+        null,
+        44.18
       ],
-      "sum": 85.76,
+      "sum": 88.09,
       "count": 2,
-      "place": 32
+      "place": 49
     },
     {
-      "runnerId": "5272371",
-      "name": "Marian KURAJK",
-      "ageGroup": "VM70-74",
-      "grades": [
-        41.89,
-        42.42,
-        null
-      ],
-      "sum": 84.31,
-      "count": 2,
-      "place": 33
-    },
-    {
-      "runnerId": "7983466",
-      "name": "Oskar RAPALSKI",
-      "ageGroup": "SM30-34",
-      "grades": [
-        40.93,
-        41.5,
-        null
-      ],
-      "sum": 82.43,
-      "count": 2,
-      "place": 34
-    },
-    {
-      "runnerId": "8230910",
-      "name": "Maciej Świętopełk TROJANOWSKI",
-      "ageGroup": "SM30-34",
-      "grades": [
-        37.82,
-        44.06,
-        null
-      ],
-      "sum": 81.88,
-      "count": 2,
-      "place": 35
-    },
-    {
-      "runnerId": "9889848",
-      "name": "Paweł ROLBIECKI",
-      "ageGroup": "VM40-44",
-      "grades": [
-        32.8,
-        47.62,
-        null
-      ],
-      "sum": 80.42,
-      "count": 2,
-      "place": 36
-    },
-    {
-      "runnerId": "12151690",
-      "name": "Marcin DANIELEWICZ",
+      "runnerId": "1884943",
+      "name": "Marcin SKŁODOWSKI",
       "ageGroup": "VM35-39",
       "grades": [
-        39.02,
-        39.94,
-        null
+        45.62,
+        null,
+        37.96
       ],
-      "sum": 78.96,
+      "sum": 83.58,
       "count": 2,
-      "place": 37
+      "place": 50
     },
     {
       "runnerId": "611534",
@@ -518,20 +687,7 @@
       ],
       "sum": 77.7,
       "count": 1,
-      "place": 38
-    },
-    {
-      "runnerId": "731778",
-      "name": "Andrzej GUŻ",
-      "ageGroup": "VM45-49",
-      "grades": [
-        71.78,
-        null,
-        null
-      ],
-      "sum": 71.78,
-      "count": 1,
-      "place": 39
+      "place": 51
     },
     {
       "runnerId": "973179",
@@ -544,7 +700,7 @@
       ],
       "sum": 69.63,
       "count": 1,
-      "place": 40
+      "place": 52
     },
     {
       "runnerId": "6486563",
@@ -557,7 +713,7 @@
       ],
       "sum": 68.88,
       "count": 1,
-      "place": 41
+      "place": 53
     },
     {
       "runnerId": "8649632",
@@ -570,20 +726,7 @@
       ],
       "sum": 68.01,
       "count": 1,
-      "place": 42
-    },
-    {
-      "runnerId": "7763924",
-      "name": "Michał BARTKOWIAK",
-      "ageGroup": "VM35-39",
-      "grades": [
-        null,
-        67.52,
-        null
-      ],
-      "sum": 67.52,
-      "count": 1,
-      "place": 43
+      "place": 54
     },
     {
       "runnerId": "7616390",
@@ -596,20 +739,7 @@
       ],
       "sum": 67.36,
       "count": 1,
-      "place": 44
-    },
-    {
-      "runnerId": "7878913",
-      "name": "Ryszard CICHY",
-      "ageGroup": "VM65-69",
-      "grades": [
-        65.66,
-        null,
-        null
-      ],
-      "sum": 65.66,
-      "count": 1,
-      "place": 45
+      "place": 55
     },
     {
       "runnerId": "1128164",
@@ -622,7 +752,7 @@
       ],
       "sum": 64.91,
       "count": 1,
-      "place": 46
+      "place": 56
     },
     {
       "runnerId": "10406658",
@@ -635,20 +765,46 @@
       ],
       "sum": 64.77,
       "count": 1,
-      "place": 47
+      "place": 57
     },
     {
-      "runnerId": "8058150",
-      "name": "Tymon BARTKOWIAK",
-      "ageGroup": "JM11-14",
+      "runnerId": "7524336",
+      "name": "Andrzej MIARCZYŃSKI",
+      "ageGroup": "VM70-74",
       "grades": [
         null,
-        63.18,
-        null
+        33.78,
+        28.84
       ],
-      "sum": 63.18,
+      "sum": 62.62,
+      "count": 2,
+      "place": 58
+    },
+    {
+      "runnerId": "12992472",
+      "name": "Artur JAŹNIEWICZ",
+      "ageGroup": "VM40-44",
+      "grades": [
+        null,
+        null,
+        61.97
+      ],
+      "sum": 61.97,
       "count": 1,
-      "place": 48
+      "place": 59
+    },
+    {
+      "runnerId": "8096401",
+      "name": "Marian KOSZAŁKA",
+      "ageGroup": "VM65-69",
+      "grades": [
+        null,
+        30.83,
+        30.23
+      ],
+      "sum": 61.06,
+      "count": 2,
+      "place": 60
     },
     {
       "runnerId": "568263",
@@ -661,7 +817,7 @@
       ],
       "sum": 60.76,
       "count": 1,
-      "place": 49
+      "place": 61
     },
     {
       "runnerId": "8047963",
@@ -674,7 +830,33 @@
       ],
       "sum": 60.63,
       "count": 1,
-      "place": 50
+      "place": 62
+    },
+    {
+      "runnerId": "8953626",
+      "name": "Maciej BOCHYŃSKI",
+      "ageGroup": "VM35-39",
+      "grades": [
+        null,
+        null,
+        60.54
+      ],
+      "sum": 60.54,
+      "count": 1,
+      "place": 63
+    },
+    {
+      "runnerId": "4406109",
+      "name": "Mariusz ROKITA",
+      "ageGroup": "VM50-54",
+      "grades": [
+        null,
+        null,
+        59.59
+      ],
+      "sum": 59.59,
+      "count": 1,
+      "place": 64
     },
     {
       "runnerId": "11761698",
@@ -687,7 +869,7 @@
       ],
       "sum": 59.38,
       "count": 1,
-      "place": 51
+      "place": 65
     },
     {
       "runnerId": "9616351",
@@ -700,20 +882,7 @@
       ],
       "sum": 58.81,
       "count": 1,
-      "place": 52
-    },
-    {
-      "runnerId": "7933365",
-      "name": "Jan KAMIŃSKI",
-      "ageGroup": "VM70-74",
-      "grades": [
-        57.58,
-        null,
-        null
-      ],
-      "sum": 57.58,
-      "count": 1,
-      "place": 53
+      "place": 66
     },
     {
       "runnerId": "8822552",
@@ -726,7 +895,20 @@
       ],
       "sum": 57.39,
       "count": 1,
-      "place": 54
+      "place": 67
+    },
+    {
+      "runnerId": "7497124",
+      "name": "Henryk RICHERT",
+      "ageGroup": "VM55-59",
+      "grades": [
+        null,
+        null,
+        56.77
+      ],
+      "sum": 56.77,
+      "count": 1,
+      "place": 68
     },
     {
       "runnerId": "430893",
@@ -739,7 +921,7 @@
       ],
       "sum": 56.39,
       "count": 1,
-      "place": 55
+      "place": 69
     },
     {
       "runnerId": "7756807",
@@ -752,20 +934,20 @@
       ],
       "sum": 56.22,
       "count": 1,
-      "place": 56
+      "place": 70
     },
     {
-      "runnerId": "7739670",
-      "name": "Jacek PORTEE",
-      "ageGroup": "VM55-59",
+      "runnerId": "11031191",
+      "name": "Oleksij KLYMKO",
+      "ageGroup": "JM10",
       "grades": [
-        55.27,
         null,
-        null
+        null,
+        54.83
       ],
-      "sum": 55.27,
+      "sum": 54.83,
       "count": 1,
-      "place": 57
+      "place": 71
     },
     {
       "runnerId": "685141",
@@ -778,7 +960,46 @@
       ],
       "sum": 54.77,
       "count": 1,
-      "place": 58
+      "place": 72
+    },
+    {
+      "runnerId": "5981252",
+      "name": "Krzysztof KACZMAREK",
+      "ageGroup": "VM50-54",
+      "grades": [
+        null,
+        null,
+        54.22
+      ],
+      "sum": 54.22,
+      "count": 1,
+      "place": 73
+    },
+    {
+      "runnerId": "1774139",
+      "name": "Dariusz SAMEREK",
+      "ageGroup": "VM45-49",
+      "grades": [
+        null,
+        null,
+        53.93
+      ],
+      "sum": 53.93,
+      "count": 1,
+      "place": 74
+    },
+    {
+      "runnerId": "1102102",
+      "name": "Piotr GAWRON",
+      "ageGroup": "VM50-54",
+      "grades": [
+        null,
+        null,
+        53.93
+      ],
+      "sum": 53.93,
+      "count": 1,
+      "place": 75
     },
     {
       "runnerId": "3830061",
@@ -791,7 +1012,20 @@
       ],
       "sum": 53.59,
       "count": 1,
-      "place": 59
+      "place": 76
+    },
+    {
+      "runnerId": "7522871",
+      "name": "Robert SIKORSKI",
+      "ageGroup": "VM45-49",
+      "grades": [
+        null,
+        null,
+        53.42
+      ],
+      "sum": 53.42,
+      "count": 1,
+      "place": 77
     },
     {
       "runnerId": "4119995",
@@ -804,7 +1038,20 @@
       ],
       "sum": 53.35,
       "count": 1,
-      "place": 60
+      "place": 78
+    },
+    {
+      "runnerId": "364146",
+      "name": "Paweł TUSK",
+      "ageGroup": "VM35-39",
+      "grades": [
+        null,
+        null,
+        53.07
+      ],
+      "sum": 53.07,
+      "count": 1,
+      "place": 79
     },
     {
       "runnerId": "7512949",
@@ -817,7 +1064,7 @@
       ],
       "sum": 52.98,
       "count": 1,
-      "place": 61
+      "place": 80
     },
     {
       "runnerId": "3231192",
@@ -830,7 +1077,7 @@
       ],
       "sum": 52.89,
       "count": 1,
-      "place": 62
+      "place": 81
     },
     {
       "runnerId": "5091836",
@@ -843,7 +1090,7 @@
       ],
       "sum": 52.7,
       "count": 1,
-      "place": 63
+      "place": 82
     },
     {
       "runnerId": "301761",
@@ -856,7 +1103,7 @@
       ],
       "sum": 52.59,
       "count": 1,
-      "place": 64
+      "place": 83
     },
     {
       "runnerId": "7517118",
@@ -869,7 +1116,20 @@
       ],
       "sum": 51.98,
       "count": 1,
-      "place": 65
+      "place": 84
+    },
+    {
+      "runnerId": "251009",
+      "name": "Marek PODOLSKI",
+      "ageGroup": "VM40-44",
+      "grades": [
+        null,
+        null,
+        51.74
+      ],
+      "sum": 51.74,
+      "count": 1,
+      "place": 85
     },
     {
       "runnerId": "8549019",
@@ -882,7 +1142,7 @@
       ],
       "sum": 51.52,
       "count": 1,
-      "place": 66
+      "place": 86
     },
     {
       "runnerId": "8036705",
@@ -895,7 +1155,7 @@
       ],
       "sum": 50.93,
       "count": 1,
-      "place": 67
+      "place": 87
     },
     {
       "runnerId": "8289018",
@@ -908,20 +1168,7 @@
       ],
       "sum": 50.87,
       "count": 1,
-      "place": 68
-    },
-    {
-      "runnerId": "8595153",
-      "name": "Krzysztof SOBIESKI",
-      "ageGroup": "SM30-34",
-      "grades": [
-        null,
-        50.52,
-        null
-      ],
-      "sum": 50.52,
-      "count": 1,
-      "place": 69
+      "place": 88
     },
     {
       "runnerId": "7333731",
@@ -934,7 +1181,7 @@
       ],
       "sum": 50.23,
       "count": 1,
-      "place": 70
+      "place": 89
     },
     {
       "runnerId": "4844188",
@@ -947,7 +1194,7 @@
       ],
       "sum": 49.34,
       "count": 1,
-      "place": 71
+      "place": 90
     },
     {
       "runnerId": "8470409",
@@ -960,7 +1207,7 @@
       ],
       "sum": 48.98,
       "count": 1,
-      "place": 72
+      "place": 91
     },
     {
       "runnerId": "8165100",
@@ -973,20 +1220,7 @@
       ],
       "sum": 48.84,
       "count": 1,
-      "place": 73
-    },
-    {
-      "runnerId": "5525982",
-      "name": "Michael LASKOWSKI",
-      "ageGroup": "VM45-49",
-      "grades": [
-        48.39,
-        null,
-        null
-      ],
-      "sum": 48.39,
-      "count": 1,
-      "place": 74
+      "place": 92
     },
     {
       "runnerId": "11581710",
@@ -999,7 +1233,20 @@
       ],
       "sum": 48.35,
       "count": 1,
-      "place": 75
+      "place": 93
+    },
+    {
+      "runnerId": "11037537",
+      "name": "Kamil PRUSINOWSKI",
+      "ageGroup": "VM45-49",
+      "grades": [
+        null,
+        null,
+        48.31
+      ],
+      "sum": 48.31,
+      "count": 1,
+      "place": 94
     },
     {
       "runnerId": "8153291",
@@ -1012,7 +1259,7 @@
       ],
       "sum": 48.02,
       "count": 1,
-      "place": 76
+      "place": 95
     },
     {
       "runnerId": "7568450",
@@ -1025,7 +1272,7 @@
       ],
       "sum": 47.67,
       "count": 1,
-      "place": 77
+      "place": 96
     },
     {
       "runnerId": "5220224",
@@ -1038,7 +1285,7 @@
       ],
       "sum": 47.62,
       "count": 1,
-      "place": 78
+      "place": 97
     },
     {
       "runnerId": "247656",
@@ -1051,7 +1298,20 @@
       ],
       "sum": 47.34,
       "count": 1,
-      "place": 79
+      "place": 98
+    },
+    {
+      "runnerId": "13247917",
+      "name": "Jakub ŚWIRYDCZUK",
+      "ageGroup": "SM20-24",
+      "grades": [
+        null,
+        null,
+        46.63
+      ],
+      "sum": 46.63,
+      "count": 1,
+      "place": 99
     },
     {
       "runnerId": "10381189",
@@ -1064,33 +1324,7 @@
       ],
       "sum": 45.84,
       "count": 1,
-      "place": 80
-    },
-    {
-      "runnerId": "692577",
-      "name": "Adam JODKO-NARKIEWICZ",
-      "ageGroup": "VM45-49",
-      "grades": [
-        null,
-        45.73,
-        null
-      ],
-      "sum": 45.73,
-      "count": 1,
-      "place": 81
-    },
-    {
-      "runnerId": "1884943",
-      "name": "Marcin SKŁODOWSKI",
-      "ageGroup": "VM35-39",
-      "grades": [
-        45.62,
-        null,
-        null
-      ],
-      "sum": 45.62,
-      "count": 1,
-      "place": 82
+      "place": 100
     },
     {
       "runnerId": "7199535",
@@ -1103,20 +1337,7 @@
       ],
       "sum": 45.44,
       "count": 1,
-      "place": 83
-    },
-    {
-      "runnerId": "7497541",
-      "name": "Artur SZULC",
-      "ageGroup": "VM55-59",
-      "grades": [
-        null,
-        44.9,
-        null
-      ],
-      "sum": 44.9,
-      "count": 1,
-      "place": 84
+      "place": 101
     },
     {
       "runnerId": "8153288",
@@ -1129,33 +1350,7 @@
       ],
       "sum": 44.33,
       "count": 1,
-      "place": 85
-    },
-    {
-      "runnerId": "12654550",
-      "name": "Jake JOHNSTONE",
-      "ageGroup": "SM30-34",
-      "grades": [
-        43.91,
-        null,
-        null
-      ],
-      "sum": 43.91,
-      "count": 1,
-      "place": 86
-    },
-    {
-      "runnerId": "11685469",
-      "name": "Robert NAPIÓRKOWSKI",
-      "ageGroup": "VM45-49",
-      "grades": [
-        null,
-        42.98,
-        null
-      ],
-      "sum": 42.98,
-      "count": 1,
-      "place": 87
+      "place": 102
     },
     {
       "runnerId": "3964840",
@@ -1168,7 +1363,46 @@
       ],
       "sum": 42.76,
       "count": 1,
-      "place": 88
+      "place": 103
+    },
+    {
+      "runnerId": "420836",
+      "name": "Jan POBŁOCKI",
+      "ageGroup": "VM65-69",
+      "grades": [
+        null,
+        null,
+        42.37
+      ],
+      "sum": 42.37,
+      "count": 1,
+      "place": 104
+    },
+    {
+      "runnerId": "11353772",
+      "name": "Mateusz MIELEWCZYK",
+      "ageGroup": "VM35-39",
+      "grades": [
+        null,
+        null,
+        40.79
+      ],
+      "sum": 40.79,
+      "count": 1,
+      "place": 105
+    },
+    {
+      "runnerId": "6818410",
+      "name": "Jacek LATOSIŃSKI",
+      "ageGroup": "VM40-44",
+      "grades": [
+        null,
+        null,
+        38.97
+      ],
+      "sum": 38.97,
+      "count": 1,
+      "place": 106
     },
     {
       "runnerId": "336250",
@@ -1181,7 +1415,7 @@
       ],
       "sum": 38.81,
       "count": 1,
-      "place": 89
+      "place": 107
     },
     {
       "runnerId": "2066675",
@@ -1194,7 +1428,7 @@
       ],
       "sum": 37.19,
       "count": 1,
-      "place": 90
+      "place": 108
     },
     {
       "runnerId": "12511570",
@@ -1207,20 +1441,20 @@
       ],
       "sum": 37.1,
       "count": 1,
-      "place": 91
+      "place": 109
     },
     {
-      "runnerId": "7524336",
-      "name": "Andrzej MIARCZYŃSKI",
-      "ageGroup": "VM70-74",
+      "runnerId": "11299768",
+      "name": "Mateusz MIŚ",
+      "ageGroup": "SM30-34",
       "grades": [
         null,
-        33.78,
-        null
+        null,
+        36.79
       ],
-      "sum": 33.78,
+      "sum": 36.79,
       "count": 1,
-      "place": 92
+      "place": 110
     },
     {
       "runnerId": "3960315",
@@ -1233,7 +1467,7 @@
       ],
       "sum": 33.7,
       "count": 1,
-      "place": 93
+      "place": 111
     },
     {
       "runnerId": "7193931",
@@ -1246,20 +1480,20 @@
       ],
       "sum": 33.6,
       "count": 1,
-      "place": 94
+      "place": 112
     },
     {
-      "runnerId": "8096401",
-      "name": "Marian KOSZAŁKA",
-      "ageGroup": "VM65-69",
+      "runnerId": "11735871",
+      "name": "Arkadiusz MENTEL",
+      "ageGroup": "VM50-54",
       "grades": [
         null,
-        30.83,
-        null
+        null,
+        29.58
       ],
-      "sum": 30.83,
+      "sum": 29.58,
       "count": 1,
-      "place": 95
+      "place": 113
     },
     {
       "runnerId": "7769127",
@@ -1272,7 +1506,7 @@
       ],
       "sum": 28.33,
       "count": 1,
-      "place": 96
+      "place": 114
     }
   ],
   "women": [
@@ -1283,10 +1517,10 @@
       "grades": [
         70.39,
         68.81,
-        null
+        69.93
       ],
-      "sum": 139.2,
-      "count": 2,
+      "sum": 209.13,
+      "count": 3,
       "place": 1
     },
     {
@@ -1296,10 +1530,10 @@
       "grades": [
         61.85,
         63.52,
-        null
+        61.59
       ],
-      "sum": 125.37,
-      "count": 2,
+      "sum": 186.96,
+      "count": 3,
       "place": 2
     },
     {
@@ -1309,10 +1543,10 @@
       "grades": [
         60.49,
         58.81,
-        null
+        60.17
       ],
-      "sum": 119.3,
-      "count": 2,
+      "sum": 179.47,
+      "count": 3,
       "place": 3
     },
     {
@@ -1322,10 +1556,10 @@
       "grades": [
         57.26,
         59.22,
-        null
+        58.71
       ],
-      "sum": 116.48,
-      "count": 2,
+      "sum": 175.19,
+      "count": 3,
       "place": 4
     },
     {
@@ -1335,10 +1569,10 @@
       "grades": [
         55.96,
         56.56,
-        null
+        55.27
       ],
-      "sum": 112.52,
-      "count": 2,
+      "sum": 167.79,
+      "count": 3,
       "place": 5
     },
     {
@@ -1348,10 +1582,10 @@
       "grades": [
         54.79,
         55.32,
-        null
+        55.32
       ],
-      "sum": 110.11,
-      "count": 2,
+      "sum": 165.43,
+      "count": 3,
       "place": 6
     },
     {
@@ -1361,10 +1595,10 @@
       "grades": [
         52.32,
         56.44,
-        null
+        55.37
       ],
-      "sum": 108.76,
-      "count": 2,
+      "sum": 164.13,
+      "count": 3,
       "place": 7
     },
     {
@@ -1374,63 +1608,11 @@
       "grades": [
         53.33,
         54.83,
-        null
+        55.41
       ],
-      "sum": 108.16,
-      "count": 2,
+      "sum": 163.57,
+      "count": 3,
       "place": 8
-    },
-    {
-      "runnerId": "1165131",
-      "name": "Bogumiła TROJANOWSKA",
-      "ageGroup": "VW60-64",
-      "grades": [
-        52.78,
-        51.55,
-        null
-      ],
-      "sum": 104.33,
-      "count": 2,
-      "place": 9
-    },
-    {
-      "runnerId": "6682894",
-      "name": "Małgorzata MACIERZANKA",
-      "ageGroup": "VW45-49",
-      "grades": [
-        51.96,
-        51.16,
-        null
-      ],
-      "sum": 103.12,
-      "count": 2,
-      "place": 10
-    },
-    {
-      "runnerId": "9261365",
-      "name": "Izabela HENDRICH",
-      "ageGroup": "VW45-49",
-      "grades": [
-        57.45,
-        42.37,
-        null
-      ],
-      "sum": 99.82,
-      "count": 2,
-      "place": 11
-    },
-    {
-      "runnerId": "4112039",
-      "name": "Agata ORŁOWSKA",
-      "ageGroup": "VW40-44",
-      "grades": [
-        44.22,
-        52.56,
-        null
-      ],
-      "sum": 96.78,
-      "count": 2,
-      "place": 12
     },
     {
       "runnerId": "1252707",
@@ -1439,10 +1621,62 @@
       "grades": [
         33.09,
         63.48,
-        null
+        64.77
       ],
-      "sum": 96.57,
-      "count": 2,
+      "sum": 161.34,
+      "count": 3,
+      "place": 9
+    },
+    {
+      "runnerId": "9261365",
+      "name": "Izabela HENDRICH",
+      "ageGroup": "VW45-49",
+      "grades": [
+        57.45,
+        42.37,
+        58.0
+      ],
+      "sum": 157.82,
+      "count": 3,
+      "place": 10
+    },
+    {
+      "runnerId": "6682894",
+      "name": "Małgorzata MACIERZANKA",
+      "ageGroup": "VW45-49",
+      "grades": [
+        51.96,
+        51.16,
+        52.56
+      ],
+      "sum": 155.68,
+      "count": 3,
+      "place": 11
+    },
+    {
+      "runnerId": "1165131",
+      "name": "Bogumiła TROJANOWSKA",
+      "ageGroup": "VW60-64",
+      "grades": [
+        52.78,
+        51.55,
+        48.54
+      ],
+      "sum": 152.87,
+      "count": 3,
+      "place": 12
+    },
+    {
+      "runnerId": "4112039",
+      "name": "Agata ORŁOWSKA",
+      "ageGroup": "VW45-49",
+      "grades": [
+        44.22,
+        52.56,
+        50.48
+      ],
+      "sum": 147.26,
+      "count": 3,
       "place": 13
     },
     {
@@ -1452,10 +1686,10 @@
       "grades": [
         48.31,
         47.54,
-        null
+        48.0
       ],
-      "sum": 95.85,
-      "count": 2,
+      "sum": 143.85,
+      "count": 3,
       "place": 14
     },
     {
@@ -1465,24 +1699,11 @@
       "grades": [
         45.75,
         48.18,
-        null
+        49.68
       ],
-      "sum": 93.93,
-      "count": 2,
+      "sum": 143.61,
+      "count": 3,
       "place": 15
-    },
-    {
-      "runnerId": "2249987",
-      "name": "Aleksandra KOWALSKA",
-      "ageGroup": "VW35-39",
-      "grades": [
-        46.02,
-        43.38,
-        null
-      ],
-      "sum": 89.4,
-      "count": 2,
-      "place": 16
     },
     {
       "runnerId": "6629431",
@@ -1491,11 +1712,167 @@
       "grades": [
         41.75,
         46.81,
-        null
+        45.21
       ],
-      "sum": 88.56,
-      "count": 2,
+      "sum": 133.77,
+      "count": 3,
+      "place": 16
+    },
+    {
+      "runnerId": "2249987",
+      "name": "Aleksandra KOWALSKA",
+      "ageGroup": "VW35-39",
+      "grades": [
+        46.02,
+        43.38,
+        42.33
+      ],
+      "sum": 131.73,
+      "count": 3,
       "place": 17
+    },
+    {
+      "runnerId": "7769649",
+      "name": "Magda IWANOWICZ",
+      "ageGroup": "VW40-44",
+      "grades": [
+        null,
+        63.74,
+        59.11
+      ],
+      "sum": 122.85,
+      "count": 2,
+      "place": 18
+    },
+    {
+      "runnerId": "1065433",
+      "name": "Katarzyna KINOWSKA",
+      "ageGroup": "VW40-44",
+      "grades": [
+        null,
+        54.95,
+        56.73
+      ],
+      "sum": 111.68,
+      "count": 2,
+      "place": 19
+    },
+    {
+      "runnerId": "9309816",
+      "name": "Bogumiła CIROCKA",
+      "ageGroup": "VW60-64",
+      "grades": [
+        28.29,
+        35.7,
+        40.96
+      ],
+      "sum": 104.95,
+      "count": 3,
+      "place": 20
+    },
+    {
+      "runnerId": "11002691",
+      "name": "Yeseniia KLYMKO",
+      "ageGroup": "JW11-14",
+      "grades": [
+        null,
+        52.64,
+        50.81
+      ],
+      "sum": 103.45,
+      "count": 2,
+      "place": 21
+    },
+    {
+      "runnerId": "8168495",
+      "name": "Agata BARTKOWIAK",
+      "ageGroup": "VW40-44",
+      "grades": [
+        null,
+        47.25,
+        50.3
+      ],
+      "sum": 97.55,
+      "count": 2,
+      "place": 22
+    },
+    {
+      "runnerId": "4421560",
+      "name": "Agnieszka Beata WAŻNA",
+      "ageGroup": "VW35-39",
+      "grades": [
+        47.84,
+        null,
+        46.09
+      ],
+      "sum": 93.93,
+      "count": 2,
+      "place": 23
+    },
+    {
+      "runnerId": "11380260",
+      "name": "Aleksandra GAŃCZA",
+      "ageGroup": "VW35-39",
+      "grades": [
+        32.48,
+        30.28,
+        29.84
+      ],
+      "sum": 92.6,
+      "count": 3,
+      "place": 24
+    },
+    {
+      "runnerId": "4935112",
+      "name": "Agnieszka SITEK",
+      "ageGroup": "SW30-34",
+      "grades": [
+        56.16,
+        null,
+        27.63
+      ],
+      "sum": 83.79,
+      "count": 2,
+      "place": 25
+    },
+    {
+      "runnerId": "4149398",
+      "name": "Magdalena ROSA",
+      "ageGroup": "SW30-34",
+      "grades": [
+        null,
+        41.48,
+        40.67
+      ],
+      "sum": 82.15,
+      "count": 2,
+      "place": 26
+    },
+    {
+      "runnerId": "10196738",
+      "name": "Ewa KRAKOWIAK",
+      "ageGroup": "VW70-74",
+      "grades": [
+        37.2,
+        null,
+        36.88
+      ],
+      "sum": 74.08,
+      "count": 2,
+      "place": 27
+    },
+    {
+      "runnerId": "5462926",
+      "name": "Joanna DZIEWIATOWSKA",
+      "ageGroup": "VW50-54",
+      "grades": [
+        30.84,
+        null,
+        42.66
+      ],
+      "sum": 73.5,
+      "count": 2,
+      "place": 28
     },
     {
       "runnerId": "8650055",
@@ -1508,46 +1885,20 @@
       ],
       "sum": 64.97,
       "count": 1,
-      "place": 18
+      "place": 29
     },
     {
-      "runnerId": "9309816",
-      "name": "Bogumiła CIROCKA",
-      "ageGroup": "VW60-64",
-      "grades": [
-        28.29,
-        35.7,
-        null
-      ],
-      "sum": 63.99,
-      "count": 2,
-      "place": 19
-    },
-    {
-      "runnerId": "7769649",
-      "name": "Magda IWANOWICZ",
-      "ageGroup": "VW40-44",
+      "runnerId": "3732977",
+      "name": "Elżbieta STAWARSKA",
+      "ageGroup": "VW45-49",
       "grades": [
         null,
-        63.74,
-        null
+        null,
+        62.09
       ],
-      "sum": 63.74,
+      "sum": 62.09,
       "count": 1,
-      "place": 20
-    },
-    {
-      "runnerId": "11380260",
-      "name": "Aleksandra GAŃCZA",
-      "ageGroup": "VW35-39",
-      "grades": [
-        32.48,
-        30.28,
-        null
-      ],
-      "sum": 62.76,
-      "count": 2,
-      "place": 21
+      "place": 30
     },
     {
       "runnerId": "2044085",
@@ -1560,7 +1911,20 @@
       ],
       "sum": 61.26,
       "count": 1,
-      "place": 22
+      "place": 31
+    },
+    {
+      "runnerId": "7497120",
+      "name": "Danuta RICHERT",
+      "ageGroup": "VW45-49",
+      "grades": [
+        null,
+        null,
+        60.5
+      ],
+      "sum": 60.5,
+      "count": 1,
+      "place": 32
     },
     {
       "runnerId": "590099",
@@ -1573,7 +1937,7 @@
       ],
       "sum": 57.1,
       "count": 1,
-      "place": 23
+      "place": 33
     },
     {
       "runnerId": "5845884",
@@ -1586,7 +1950,7 @@
       ],
       "sum": 57.08,
       "count": 1,
-      "place": 24
+      "place": 34
     },
     {
       "runnerId": "498860",
@@ -1599,7 +1963,20 @@
       ],
       "sum": 57.03,
       "count": 1,
-      "place": 25
+      "place": 35
+    },
+    {
+      "runnerId": "7018952",
+      "name": "Katarzyna Magdalena ŚWITAŁA",
+      "ageGroup": "VW40-44",
+      "grades": [
+        null,
+        null,
+        57.0
+      ],
+      "sum": 57.0,
+      "count": 1,
+      "place": 36
     },
     {
       "runnerId": "4119921",
@@ -1612,7 +1989,7 @@
       ],
       "sum": 56.93,
       "count": 1,
-      "place": 26
+      "place": 37
     },
     {
       "runnerId": "7987808",
@@ -1625,20 +2002,20 @@
       ],
       "sum": 56.5,
       "count": 1,
-      "place": 27
+      "place": 38
     },
     {
-      "runnerId": "4935112",
-      "name": "Agnieszka SITEK",
-      "ageGroup": "SW30-34",
+      "runnerId": "4417162",
+      "name": "Maja ROKITA",
+      "ageGroup": "SW20-24",
       "grades": [
-        56.16,
         null,
-        null
+        null,
+        56.06
       ],
-      "sum": 56.16,
+      "sum": 56.06,
       "count": 1,
-      "place": 28
+      "place": 39
     },
     {
       "runnerId": "4430691",
@@ -1651,20 +2028,20 @@
       ],
       "sum": 55.1,
       "count": 1,
-      "place": 29
+      "place": 40
     },
     {
-      "runnerId": "1065433",
-      "name": "Katarzyna KINOWSKA",
-      "ageGroup": "VW40-44",
+      "runnerId": "7688454",
+      "name": "Aneta KAŃSKA",
+      "ageGroup": "VW50-54",
       "grades": [
         null,
-        54.95,
-        null
+        null,
+        54.85
       ],
-      "sum": 54.95,
+      "sum": 54.85,
       "count": 1,
-      "place": 30
+      "place": 41
     },
     {
       "runnerId": "4861500",
@@ -1677,20 +2054,46 @@
       ],
       "sum": 54.82,
       "count": 1,
-      "place": 31
+      "place": 42
     },
     {
-      "runnerId": "11002691",
-      "name": "Yeseniia KLYMKO",
+      "runnerId": "7333371",
+      "name": "Dorota BĄBA",
+      "ageGroup": "VW55-59",
+      "grades": [
+        null,
+        null,
+        54.57
+      ],
+      "sum": 54.57,
+      "count": 1,
+      "place": 43
+    },
+    {
+      "runnerId": "2682402",
+      "name": "Katarzyna KACZMARZ",
+      "ageGroup": "VW35-39",
+      "grades": [
+        null,
+        null,
+        53.1
+      ],
+      "sum": 53.1,
+      "count": 1,
+      "place": 44
+    },
+    {
+      "runnerId": "12992485",
+      "name": "Jagoda JAŹNIEWICZ",
       "ageGroup": "JW11-14",
       "grades": [
         null,
-        52.64,
-        null
+        null,
+        52.83
       ],
-      "sum": 52.64,
+      "sum": 52.83,
       "count": 1,
-      "place": 32
+      "place": 45
     },
     {
       "runnerId": "7215957",
@@ -1703,33 +2106,46 @@
       ],
       "sum": 51.49,
       "count": 1,
-      "place": 33
+      "place": 46
     },
     {
-      "runnerId": "4421560",
-      "name": "Agnieszka Beata WAŻNA",
-      "ageGroup": "VW35-39",
+      "runnerId": "8869618",
+      "name": "Natalia KOZAK-SZAR",
+      "ageGroup": "VW50-54",
       "grades": [
-        47.84,
         null,
-        null
+        null,
+        49.15
       ],
-      "sum": 47.84,
+      "sum": 49.15,
       "count": 1,
-      "place": 34
+      "place": 47
     },
     {
-      "runnerId": "8168495",
-      "name": "Agata BARTKOWIAK",
-      "ageGroup": "VW40-44",
+      "runnerId": "6241552",
+      "name": "Ewa ŚWIRYDCZUK",
+      "ageGroup": "VW45-49",
       "grades": [
         null,
-        47.25,
-        null
+        null,
+        47.62
       ],
-      "sum": 47.25,
+      "sum": 47.62,
       "count": 1,
-      "place": 35
+      "place": 48
+    },
+    {
+      "runnerId": "10712894",
+      "name": "Julia WASILUK",
+      "ageGroup": "SW25-29",
+      "grades": [
+        null,
+        null,
+        46.47
+      ],
+      "sum": 46.47,
+      "count": 1,
+      "place": 49
     },
     {
       "runnerId": "3967109",
@@ -1742,7 +2158,7 @@
       ],
       "sum": 46.21,
       "count": 1,
-      "place": 36
+      "place": 50
     },
     {
       "runnerId": "430896",
@@ -1755,7 +2171,7 @@
       ],
       "sum": 45.87,
       "count": 1,
-      "place": 37
+      "place": 51
     },
     {
       "runnerId": "9864501",
@@ -1768,7 +2184,7 @@
       ],
       "sum": 45.73,
       "count": 1,
-      "place": 38
+      "place": 52
     },
     {
       "runnerId": "10220421",
@@ -1781,7 +2197,7 @@
       ],
       "sum": 44.47,
       "count": 1,
-      "place": 39
+      "place": 53
     },
     {
       "runnerId": "13213398",
@@ -1794,7 +2210,20 @@
       ],
       "sum": 43.96,
       "count": 1,
-      "place": 40
+      "place": 54
+    },
+    {
+      "runnerId": "6818301",
+      "name": "Kamila LATOSIŃSKA",
+      "ageGroup": "VW35-39",
+      "grades": [
+        null,
+        null,
+        43.1
+      ],
+      "sum": 43.1,
+      "count": 1,
+      "place": 55
     },
     {
       "runnerId": "9616233",
@@ -1807,7 +2236,20 @@
       ],
       "sum": 42.94,
       "count": 1,
-      "place": 41
+      "place": 56
+    },
+    {
+      "runnerId": "11774557",
+      "name": "Tetiana SHESTAK",
+      "ageGroup": "VW60-64",
+      "grades": [
+        null,
+        null,
+        42.47
+      ],
+      "sum": 42.47,
+      "count": 1,
+      "place": 57
     },
     {
       "runnerId": "12423412",
@@ -1820,20 +2262,7 @@
       ],
       "sum": 42.33,
       "count": 1,
-      "place": 42
-    },
-    {
-      "runnerId": "4149398",
-      "name": "Magdalena ROSA",
-      "ageGroup": "SW30-34",
-      "grades": [
-        null,
-        41.48,
-        null
-      ],
-      "sum": 41.48,
-      "count": 1,
-      "place": 43
+      "place": 58
     },
     {
       "runnerId": "9911812",
@@ -1846,7 +2275,33 @@
       ],
       "sum": 41.16,
       "count": 1,
-      "place": 44
+      "place": 59
+    },
+    {
+      "runnerId": "11157010",
+      "name": "Milena GŁADKA",
+      "ageGroup": "VW45-49",
+      "grades": [
+        null,
+        null,
+        40.15
+      ],
+      "sum": 40.15,
+      "count": 1,
+      "place": 60
+    },
+    {
+      "runnerId": "10824330",
+      "name": "Kalina GRUDZIŃSKA",
+      "ageGroup": "JW11-14",
+      "grades": [
+        null,
+        null,
+        39.46
+      ],
+      "sum": 39.46,
+      "count": 1,
+      "place": 61
     },
     {
       "runnerId": "10109999",
@@ -1859,20 +2314,7 @@
       ],
       "sum": 39.37,
       "count": 1,
-      "place": 45
-    },
-    {
-      "runnerId": "10196738",
-      "name": "Ewa KRAKOWIAK",
-      "ageGroup": "VW70-74",
-      "grades": [
-        37.2,
-        null,
-        null
-      ],
-      "sum": 37.2,
-      "count": 1,
-      "place": 46
+      "place": 62
     },
     {
       "runnerId": "11190878",
@@ -1885,7 +2327,20 @@
       ],
       "sum": 37.08,
       "count": 1,
-      "place": 47
+      "place": 63
+    },
+    {
+      "runnerId": "10782608",
+      "name": "Marika KOZICKA",
+      "ageGroup": "VW40-44",
+      "grades": [
+        null,
+        null,
+        36.5
+      ],
+      "sum": 36.5,
+      "count": 1,
+      "place": 64
     },
     {
       "runnerId": "11037628",
@@ -1898,7 +2353,33 @@
       ],
       "sum": 36.01,
       "count": 1,
-      "place": 48
+      "place": 65
+    },
+    {
+      "runnerId": "8953792",
+      "name": "Agnieszka BOCHYŃSKA",
+      "ageGroup": "VW35-39",
+      "grades": [
+        null,
+        null,
+        34.88
+      ],
+      "sum": 34.88,
+      "count": 1,
+      "place": 66
+    },
+    {
+      "runnerId": "11730763",
+      "name": "Agnieszka ZAKRZEWSKA",
+      "ageGroup": "VW45-49",
+      "grades": [
+        null,
+        null,
+        33.08
+      ],
+      "sum": 33.08,
+      "count": 1,
+      "place": 67
     },
     {
       "runnerId": "10375077",
@@ -1911,20 +2392,33 @@
       ],
       "sum": 32.63,
       "count": 1,
-      "place": 49
+      "place": 68
     },
     {
-      "runnerId": "5462926",
-      "name": "Joanna DZIEWIATOWSKA",
-      "ageGroup": "VW50-54",
+      "runnerId": "12934783",
+      "name": "Aleksandra MIJA",
+      "ageGroup": "VW45-49",
       "grades": [
-        30.84,
         null,
-        null
+        null,
+        31.83
       ],
-      "sum": 30.84,
+      "sum": 31.83,
       "count": 1,
-      "place": 50
+      "place": 69
+    },
+    {
+      "runnerId": "13259500",
+      "name": "Ewelina NADAJ",
+      "ageGroup": "VW40-44",
+      "grades": [
+        null,
+        null,
+        30.4
+      ],
+      "sum": 30.4,
+      "count": 1,
+      "place": 70
     },
     {
       "runnerId": "12511550",
@@ -1937,7 +2431,7 @@
       ],
       "sum": 28.03,
       "count": 1,
-      "place": 51
+      "place": 71
     },
     {
       "runnerId": "12665334",
@@ -1950,7 +2444,20 @@
       ],
       "sum": 26.67,
       "count": 1,
-      "place": 52
+      "place": 72
+    },
+    {
+      "runnerId": "11779560",
+      "name": "Anna Maria TOMALA",
+      "ageGroup": "SW18-19",
+      "grades": [
+        null,
+        null,
+        23.02
+      ],
+      "sum": 23.02,
+      "count": 1,
+      "place": 73
     }
   ]
 }

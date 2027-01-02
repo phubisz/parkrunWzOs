@@ -1,68 +1,29 @@
 [
     {
-        "Name": "Marcin DANIELEWICZ",
-        "RunnerID": "12151690",
-        "Report_Title": "25 Runs",
-        "num_of_visits": 9,
-        "Report_Template": "DYPLOMB25.png",
-        "CelebDate": "02.01.2027"
-    },
-    {
         "Name": "Andrzej MIARCZYŃSKI",
         "RunnerID": "7524336",
         "Report_Title": "200 Wolo",
         "num_of_visits": 7,
         "Report_Template": "DYPLOMW200.png",
-        "CelebDate": "02.01.2027"
+        "CelebDate": "09.01.2027",
+        "FirstOpportunity": "02.01.2027"
     },
     {
-        "Name": "Marian KURAJK",
-        "RunnerID": "5272371",
+        "Name": "Marek PODOLSKI",
+        "RunnerID": "251009",
         "Report_Title": "250 Runs",
-        "num_of_visits": 7,
+        "num_of_visits": 3,
         "Report_Template": "DYPLOMB250.png",
-        "CelebDate": "02.01.2027"
-    },
-    {
-        "Name": "Michał BŁAWAT",
-        "RunnerID": "12040437",
-        "Report_Title": "25 Runs",
-        "num_of_visits": 7,
-        "Report_Template": "DYPLOMB25.png",
-        "CelebDate": "02.01.2027"
-    },
-    {
-        "Name": "Bartosz NAPOLSKI",
-        "RunnerID": "4247924",
-        "Report_Title": "25 Runs",
-        "num_of_visits": 6,
-        "Report_Template": "DYPLOMB25.png",
-        "CelebDate": "02.01.2027"
+        "CelebDate": "09.01.2027"
     },
     {
         "Name": "Elżbieta TOMPOROWSKA",
         "RunnerID": "4430691",
         "Report_Title": "25 Runs",
-        "num_of_visits": 3,
-        "Report_Template": "DYPLOMB25.png",
-        "CelebDate": "02.01.2027"
-    },
-    {
-        "Name": "Gregory LEIGHTON",
-        "RunnerID": "7739680",
-        "Report_Title": "100 Runs",
-        "num_of_visits": 2,
-        "Report_Template": "DYPLOMB100.png",
-        "CelebDate": "02.01.2027",
-        "FirstOpportunity": "19.12.2026"
-    },
-    {
-        "Name": "Aleksandra ŚWITOŃSKA",
-        "RunnerID": "8065528",
-        "Report_Title": "25 Runs",
         "num_of_visits": 2,
         "Report_Template": "DYPLOMB25.png",
-        "CelebDate": "02.01.2027"
+        "CelebDate": "09.01.2027",
+        "FirstOpportunity": "02.01.2027"
     },
     {
         "Name": "Arkadiusz LEWIŃSKI",
@@ -70,6 +31,40 @@
         "Report_Title": "50 Runs",
         "num_of_visits": 1,
         "Report_Template": "DYPLOMB50.png",
-        "CelebDate": "02.01.2027"
+        "CelebDate": "09.01.2027",
+        "FirstOpportunity": "02.01.2027"
+    },
+    {
+        "Name": "Mariusz ROKITA",
+        "RunnerID": "4406109",
+        "Report_Title": "50 Runs",
+        "num_of_visits": 1,
+        "Report_Template": "DYPLOMB50.png",
+        "CelebDate": "09.01.2027"
+    },
+    {
+        "Name": "Gregory LEIGHTON",
+        "RunnerID": "7739680",
+        "Report_Title": "100 Runs",
+        "num_of_visits": 1,
+        "Report_Template": "DYPLOMB100.png",
+        "CelebDate": "09.01.2027",
+        "FirstOpportunity": "19.12.2026"
+    },
+    {
+        "Name": "Zuzanna KOWALSKA",
+        "RunnerID": "12329942",
+        "Report_Title": "25 Runs",
+        "num_of_visits": 1,
+        "Report_Template": "DYPLOMB25.png",
+        "CelebDate": "09.01.2027"
+    },
+    {
+        "Name": "Piotr GAWRON",
+        "RunnerID": "1102102",
+        "Report_Title": "25 Runs",
+        "num_of_visits": 1,
+        "Report_Template": "DYPLOMB25.png",
+        "CelebDate": "09.01.2027"
     }
 ]
